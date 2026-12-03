@@ -32,7 +32,8 @@ const LIMITS = {
   STD_DED_OLD:    50000,   /* Standard deduction — Old Regime (salaried) */
   DED_80C:        150000,  /* Section 80C cap */
   DED_NPS:        50000,   /* Section 80CCD(1B) NPS */
-  DED_80CCD2_PCT: 0.10,    /* 80CCD(2) employer NPS — 10% of basic+DA */
+  DED_80CCD2_PCT:     0.10, /* 80CCD(2) employer NPS — old regime: 10% of basic+DA */
+  DED_80CCD2_PCT_NEW: 0.14, /* 80CCD(2) employer NPS — new regime: 14% (Budget 2024) */
   DED_80D_NORM:   25000,   /* Medical insurance — self (non-senior) */
   DED_80D_SR:     50000,   /* Medical insurance — self (senior) */
   DED_80D_PAR:    25000,   /* Medical insurance — parents (non-senior) */
@@ -107,7 +108,7 @@ function computeIndividualTax(inp, regime) {
 
   /* ── 80CCD(2): Employer NPS — available in BOTH regimes ──── */
   const ded80CCD2 = npsEmployer > 0
-    ? Math.min(npsEmployer, basicDA * LIMITS.DED_80CCD2_PCT)
+    ? Math.min(npsEmployer, basicDA * (regime === 'new' ? LIMITS.DED_80CCD2_PCT_NEW : LIMITS.DED_80CCD2_PCT))
     : 0;
 
   /* ── Deductions ─────────────────────────────────────────── */

@@ -292,6 +292,12 @@ describe('computeIndividualTax — regime comparison logic', () => {
     expect(oldR.totalTax).toBeCloseTo(132600, 0);
   });
 
+  it('employer NPS 80CCD(2): 14% of basic in new regime, 10% in old', () => {
+    const inp = { ...base, salary: 2000000, basic: 1000000, npsEmployer: 200000 };
+    expect(computeIndividualTax(inp, 'new').ded80CCD2).toBe(140000);
+    expect(computeIndividualTax(inp, 'old').ded80CCD2).toBe(100000);
+  });
+
   it('both regimes produce non-negative tax', () => {
     const inp = { ...base, salary: 800000 };
     const newR = computeIndividualTax(inp, 'new');
