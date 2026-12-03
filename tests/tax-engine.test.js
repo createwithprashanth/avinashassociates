@@ -282,12 +282,14 @@ describe('computeIndividualTax — regime comparison logic', () => {
     expect(newR.totalTax).toBeLessThanOrEqual(oldR.totalTax);
   });
 
-  it('old regime is better with maximum 80C + NPS + home loan', () => {
+  it('new regime beats old at ₹15L even with full 80C + NPS + home loan (post Budget 2025 slabs)', () => {
     const inp = { ...base, salary: 1500000, c80: 150000, nps: 50000, homeloan: 200000 };
     const newR = computeIndividualTax(inp, 'new');
     const oldR = computeIndividualTax(inp, 'old');
-    // Large deductions favor old regime
-    expect(oldR.totalTax).toBeLessThanOrEqual(newR.totalTax);
+    // New: 15L − 75k = 14.25L → 93,750 + 4% cess = 97,500
+    // Old: 15L − 50k − 1.5L − 50k − 2L = 10.5L → 1,27,500 + 4% cess = 1,32,600
+    expect(newR.totalTax).toBeCloseTo(97500, 0);
+    expect(oldR.totalTax).toBeCloseTo(132600, 0);
   });
 
   it('both regimes produce non-negative tax', () => {
@@ -341,9 +343,33 @@ describe('computeBusinessTax', () => {
     expect(r.sRate).toBe(12);
   });
 
-  it('pvt: 7% surcharge when profit between 1Cr and 10Cr', () => {
+  it('pvt: no surcharge when profit ≤ 1Cr', () => {
     const r = computeBusinessTax('pvt', 100000000, 5000000, 'standard');
+    expect(r.sRate).toBe(0);
+  });
+
+  it('pvt: 7% surcharge when profit between 1Cr and 10Cr', () => {
+    const r = computeBusinessTax('pvt', 100000000, 50000000, 'standard');
     expect(r.sRate).toBe(7);
+  });
+
+  it('pvt 115BAA: flat 10% surcharge even when profit ≤ 1Cr', () => {
+    const r = computeBusinessTax('pvt', 100000000, 5000000, '115baa');
+    expect(r.sRate).toBe(10);
+    // 50L × 22% = 11L; +10% = 12.1L; +4% cess = 12,58,400 (25.168% effective)
+    expect(r.totalTax).toBeCloseTo(1258400, 0);
+  });
+
+  it('pvt 115BAA: flat 10% surcharge when profit > 10Cr (not 12%)', () => {
+    const r = computeBusinessTax('pvt', 100000000, 150000000, '115baa');
+    expect(r.sRate).toBe(10);
+  });
+
+  it('new manufacturing co (115BAB): flat 10% surcharge', () => {
+    const r = computeBusinessTax('pvt-new', 50000000, 1000000, 'standard');
+    expect(r.sRate).toBe(10);
+    // 10L × 15% = 1.5L; +10% = 1.65L; +4% cess = 1,71,600 (17.16% effective)
+    expect(r.totalTax).toBeCloseTo(171600, 0);
   });
 
   it('pvt: 12% surcharge when profit > 10Cr', () => {

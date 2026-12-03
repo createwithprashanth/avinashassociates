@@ -255,7 +255,11 @@ function computeBusinessTax(entity, turnover, profit, regime) {
   const baseTax = profit * baseRate / 100;
 
   let sRate = 0;
-  if (entity === 'llp' || entity === 'partner') {
+  const concessional = entity === 'pvt-new' || (entity === 'pvt' && regime === '115baa');
+  if (concessional) {
+    /* 115BAA / 115BAB: flat 10% surcharge, regardless of income */
+    sRate = 10;
+  } else if (entity === 'llp' || entity === 'partner') {
     if (profit > 10000000) sRate = 12;
   } else {
     if      (profit > 100000000) sRate = 12;
