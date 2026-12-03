@@ -20,7 +20,7 @@
 
   document.body.style.overflow = 'hidden';
 
-  const MIN_TIME = 1200;
+  const MIN_TIME = 600;
   const startTime = Date.now();
 
   function tryExit() {
@@ -33,7 +33,7 @@
     tryExit();
   } else {
     window.addEventListener('load', tryExit);
-    setTimeout(exitLoader, 1800); // safety cap
+    setTimeout(exitLoader, 1200); // safety cap
   }
 })();
 

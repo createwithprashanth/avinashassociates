@@ -9,12 +9,46 @@
       "source": "/tax-calculator.html",
       "destination": "/tax-calculator",
       "permanent": true
+    },
+    {
+      "source": "/favicon.ico",
+      "destination": "/images/favicon-48.png",
+      "permanent": true
     }
   ],
   "rewrites": [
     {
       "source": "/tax-calculator",
       "destination": "/tax-calculator.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/(images|team)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/tests/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ]
 }

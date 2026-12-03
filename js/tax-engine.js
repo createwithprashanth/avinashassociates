@@ -1,14 +1,14 @@
 /* ============================================================
    AVINASH & ASSOCIATES — js/tax-engine.js
-   Income Tax Computation Engine — FY 2025-26 (AY 2026-27)
+   Income Tax Computation Engine — FY 2026-27 (Tax Year 2026-27)
    Covers: New Regime, Old Regime, Capital Gains, Business/Corporate
    ============================================================ */
 
 'use strict';
 
-/* ── TAX SLABS (FY 2025-26) ────────────────────────────────── */
+/* ── TAX SLABS (FY 2026-27) ────────────────────────────────── */
 
-/* New Regime — Budget 2025 */
+/* New Regime — Budget 2025, unchanged in Budget 2026 */
 const NEW_REGIME_SLABS = [
   { upto: 400000,  rate: 0  },
   { upto: 800000,  rate: 5  },
@@ -206,10 +206,10 @@ function computeIndividualTax(inp, regime) {
   let advanceTax = null;
   if (netPayable > 10000) {
     advanceTax = [
-      { date: '15 Jun 2025', cumPct: 15,  dueAmt: totalTax * 0.15 },
-      { date: '15 Sep 2025', cumPct: 45,  dueAmt: totalTax * 0.30 },
-      { date: '15 Dec 2025', cumPct: 75,  dueAmt: totalTax * 0.30 },
-      { date: '15 Mar 2026', cumPct: 100, dueAmt: totalTax * 0.25 }
+      { date: '15 Jun 2026', cumPct: 15,  dueAmt: totalTax * 0.15 },
+      { date: '15 Sep 2026', cumPct: 45,  dueAmt: totalTax * 0.30 },
+      { date: '15 Dec 2026', cumPct: 75,  dueAmt: totalTax * 0.30 },
+      { date: '15 Mar 2027', cumPct: 100, dueAmt: totalTax * 0.25 }
     ];
   }
 
@@ -269,10 +269,10 @@ function computeBusinessTax(entity, turnover, profit, regime) {
   const effectiveRate = totalTax / profit * 100;
 
   const advanceTax = [
-    { date: '15 Jun 2025', cumPct: 15,  dueAmt: totalTax * 0.15 },
-    { date: '15 Sep 2025', cumPct: 45,  dueAmt: totalTax * 0.30 },
-    { date: '15 Dec 2025', cumPct: 75,  dueAmt: totalTax * 0.30 },
-    { date: '15 Mar 2026', cumPct: 100, dueAmt: totalTax * 0.25 }
+    { date: '15 Jun 2026', cumPct: 15,  dueAmt: totalTax * 0.15 },
+    { date: '15 Sep 2026', cumPct: 45,  dueAmt: totalTax * 0.30 },
+    { date: '15 Dec 2026', cumPct: 75,  dueAmt: totalTax * 0.30 },
+    { date: '15 Mar 2027', cumPct: 100, dueAmt: totalTax * 0.25 }
   ];
 
   return { entity, baseRate, baseTax, sRate, surcharge, cess, totalTax, pat, effectiveRate, advanceTax };

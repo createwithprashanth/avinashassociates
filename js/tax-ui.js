@@ -191,7 +191,7 @@ function renderIndividualResults(current, altRegime) {
   const advEl = document.getElementById('ind-adv-section');
   if (advEl) {
     if (r.advanceTax) {
-      let advHtml = `<div class="tc-section-title" style="margin-top:20px">Advance Tax Schedule — FY 2025–26</div>
+      let advHtml = `<div class="tc-section-title" style="margin-top:20px">Advance Tax Schedule — FY 2026–27</div>
         <div class="tc-info-banner" style="margin-bottom:12px">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
           Your estimated tax exceeds ₹10,000 — advance tax instalments are required to avoid interest u/s 234B/234C.

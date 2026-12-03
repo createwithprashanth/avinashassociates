@@ -117,6 +117,9 @@
   font-size: clamp(2.4rem, 4.2vw, 3.6rem);
   color: white; line-height: 1.07;
 }
+.hero-heading .hero-eyebrow {
+  display: block; margin-bottom: 22px; line-height: 1.4;
+}
 .hero-heading .highlight {
   background: var(--grad-gold);
   -webkit-background-clip: text;

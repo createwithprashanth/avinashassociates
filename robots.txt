@@ -1,4 +1,23 @@
+# M Avinash & Associates — Chartered Accountants, Hyderabad
+# Search engines and AI assistants are welcome to read and cite this site.
+
 User-agent: *
 Allow: /
+Disallow: /tests/
+
+# AI search / answer engines (explicitly allowed)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+Disallow: /tests/
 
 Sitemap: https://avinashandassociates.com/sitemap.xml
