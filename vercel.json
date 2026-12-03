@@ -1,4 +1,5 @@
 {
+  "cleanUrls": true,
   "redirects": [
     {
       "source": "/index.html",
@@ -6,20 +7,9 @@
       "permanent": true
     },
     {
-      "source": "/tax-calculator.html",
-      "destination": "/tax-calculator",
-      "permanent": true
-    },
-    {
       "source": "/favicon.ico",
       "destination": "/images/favicon-48.png",
       "permanent": true
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/tax-calculator",
-      "destination": "/tax-calculator.html"
     }
   ],
   "headers": [
