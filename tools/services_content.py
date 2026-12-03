@@ -457,8 +457,8 @@ SERVICES = [
         "eyebrow": "NRIs · 100% remote",
         "h1": "NRI Tax Services in India — Filed Remotely by Hyderabad CAs",
         "title": "NRI Tax Filing in India by CAs | M Avinash &amp; Associates",
-        "meta": "CA services for NRIs, fully online: Indian ITR filing, TDS refunds, DTAA relief, Form 15CA/15CB, NRI property sale, lower TDS certificates and NRE/NRO advice.",
-        "answer": "M Avinash &amp; Associates handles Indian tax for NRIs in 6+ countries, entirely online. We file NRI income tax returns, recover excess TDS, apply DTAA relief, issue Form 15CB for remittances, and manage tax on property sales — including lower-TDS certificates. NRIs are taxed in India only on income earned or received in India, such as rent, NRO interest and capital gains. NRI returns start at ₹3,999.",
+        "meta": "CA services for NRIs, fully online: Indian ITR filing, TDS refunds, DTAA relief, Forms 145/146 (15CA/15CB), NRI property sale, lower TDS certificates and NRE/NRO advice.",
+        "answer": "M Avinash &amp; Associates handles Indian tax for NRIs in 6+ countries, entirely online. We file NRI income tax returns, recover excess TDS, apply DTAA relief, issue Form 146 (formerly 15CB) for remittances, and manage tax on property sales — including lower-TDS certificates. NRIs are taxed in India only on income earned or received in India, such as rent, NRO interest and capital gains. NRI returns start at ₹3,999.",
         "facts": [
             ("NRI ITR fee", "₹3,999 – ₹8,999"),
             ("Service", "100% online"),
@@ -485,7 +485,7 @@ SERVICES = [
             ("included", "What we do for NRIs", ul([
                 "Income tax return filing for NRIs (ITR-2 / ITR-3), with DTAA relief",
                 "Refund of excess TDS on NRO interest, rent or property sale",
-                "Form 15CA / 15CB for sending money abroad from NRO accounts",
+                "Form 145 / 146 (formerly 15CA / 15CB) for sending money abroad from NRO accounts",
                 "Tax on sale of property in India — capital gains computation and reinvestment planning",
                 "Lower or nil TDS certificate applications before a property sale",
                 "Tax Residency Certificate (TRC) and Form 10F guidance for DTAA benefits",
@@ -494,14 +494,14 @@ SERVICES = [
             ])),
             ("property", "Selling property in India as an NRI", join(
                 p("When an NRI sells property, the buyer must deduct TDS on the capital gain at <strong>12.5% plus surcharge and cess</strong> for long-term gains — and in practice many buyers deduct it on the full sale price. That can lock up a large part of the sale proceeds until you file a return and claim a refund."),
-                p("We apply for a <strong>lower TDS certificate</strong> from the income tax department before the sale, compute the actual gain (with exemptions for reinvesting in a house or specified bonds where eligible), issue Form 15CB for the remittance, and file your return."),
+                p("We apply for a <strong>lower TDS certificate</strong> from the income tax department before the sale, compute the actual gain (with exemptions for reinvesting in a house or specified bonds where eligible), issue Form 146 (formerly 15CB) for the remittance, and file your return."),
             )),
             ("process", "How it works — without visiting India", steps([
                 ("Video call", "we understand your Indian income, accounts and plans — at a time that suits your time zone"),
                 ("Secure document sharing", "statements, Form 16A / TDS certificates and property papers over email or a secure link"),
                 ("Computation and review", "we compute tax, DTAA relief and refunds and walk you through it"),
                 ("Filing", "we file the return and help you e-verify it online"),
-                ("Remittance support", "Form 15CA / 15CB issued so your bank can process the transfer"),
+                ("Remittance support", "Form 146 issued and Form 145 filed (formerly 15CB / 15CA) so your bank can process the transfer"),
             ])),
             ("fees", "Fees", table(
                 ["Service", "Indicative fee", "Timeline"],
@@ -519,9 +519,9 @@ SERVICES = [
             ("Can NRIs file Indian taxes without coming to India?",
              "Yes. We handle the whole process online — documents by email, review on a video call, and e-verification through net banking or a digital method."),
             ("What is Form 15CA and 15CB?",
-             "Form 15CA is a declaration the remitter files online before sending money abroad. Form 15CB is a Chartered Accountant's certificate confirming the tax position of the payment. Banks need them before remitting most payments from an NRO account."),
+             "Form 15CA (now Form 145) is a declaration the remitter files online before sending money abroad. Form 15CB (now Form 146) is a Chartered Accountant's certificate confirming the tax position of the payment. The new numbers apply from 1 April 2026 under the Income-tax Act, 2025. Banks need them before remitting most payments from an NRO account. See our <a href=\"/guides/form-15ca-15cb-form-145-146\">guide to Forms 145 and 146</a>."),
             ("How much money can an NRI send abroad from an NRO account?",
-             "Up to USD 1 million per financial year, after taxes are paid, supported by Form 15CA and, where required, Form 15CB."),
+             "Up to USD 1 million per financial year, after taxes are paid, supported by Form 145 and, where required, Form 146 (formerly 15CA and 15CB)."),
             ("Is interest on an NRE account taxable?",
              "No. Interest on NRE and FCNR deposits is tax-free in India while you are a non-resident. NRO interest is taxable."),
             ("How can I reduce TDS when selling my property in India?",

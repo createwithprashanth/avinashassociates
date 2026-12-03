@@ -211,6 +211,19 @@
   box-shadow: 0 8px 24px rgba(37,211,102,.4);
 }
 
+/* ── Guides ─────────────────────────────────────────────── */
+.sp-byline { font-size: 13.5px; color: rgba(248,250,252,.75); margin: 0; }
+.sp-byline a { color: var(--gold-vivid); }
+.sp-takeaways .sp-list li { background: var(--light-bg); }
+.sp-sources ul { padding-left: 18px; line-height: 1.8; }
+.sp-guide-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.sp-guide-card .sp-eyebrow { color: var(--accent); margin-bottom: 8px; }
+.sp-guide-card h2 { font-size: 1.15rem; line-height: 1.35; margin: 0 0 10px; }
+.sp-guide-card h2 a { color: var(--text-heading); text-decoration: none; }
+.sp-guide-card h2 a:hover { color: var(--accent-hover); text-decoration: underline; }
+.sp-guide-card p { font-size: 14px; line-height: 1.65; }
+.sp-guide-date { color: #6B7280; font-size: 12.5px !important; margin: 0 !important; }
+
 /* ── Responsive ──────────────────────────────────────────── */
 @media (max-width: 960px) {
   .sp-grid { grid-template-columns: minmax(0, 1fr); gap: 8px; }

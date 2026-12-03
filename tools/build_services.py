@@ -183,6 +183,7 @@ def footer(current: str) -> str:
           <ul>
 {svc_links}
             <li><a href="/tax-calculator">Income Tax Calculator</a></li>
+            <li><a href="/guides">Tax &amp; GST Guides</a></li>
           </ul>
         </div>
         <div>
