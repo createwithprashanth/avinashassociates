@@ -9,6 +9,7 @@ and /guides via cleanUrls). Content lives in tools/guides_content.py.
 Shares nav, footer and helpers with tools/build_services.py.
 """
 import json
+import re
 import sys
 from pathlib import Path
 from urllib.parse import quote
@@ -53,7 +54,8 @@ def head(title, meta, url, og_type, ld, modified):
   <meta name="theme-color" content="#064E3B">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
   <link rel="stylesheet" href="/css/variables.css">
   <link rel="stylesheet" href="/css/base.css">
   <link rel="stylesheet" href="/css/nav.css">
@@ -278,6 +280,57 @@ def render_index():
 ''' + tail(WA)
 
 
+def render_404():
+    """Served by Vercel for any unknown URL (with a 404 status)."""
+    svc = "\n".join(f'              <li><a href="/{s["slug"]}">{s["short"]} →</a></li>' for s in BY_SLUG.values())
+    gd = "\n".join(f'              <li><a href="/guides/{g["slug"]}">{g["short"]} →</a></li>' for g in GUIDES)
+    page = head("Page not found | M Avinash &amp; Associates",
+                "This page doesn't exist. Find our CA services, tax guides and contact details.",
+                SITE + "/", "website", [], max(g["modified"] for g in GUIDES))
+    page = page.replace('<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">',
+                        '<meta name="robots" content="noindex">')
+    page = page.replace(f'  <link rel="canonical" href="{SITE}/">\n', "")
+    page = re.sub(r'  <script type="application/ld\+json">.*?</script>\n', "", page, flags=re.S)
+    return page + f'''
+  <main id="main">
+    <header class="sp-hero">
+      <div class="sp-wrap">
+        <p class="sp-eyebrow">Error 404</p>
+        <h1 class="sp-h1">We couldn't find that page</h1>
+        <p class="sp-answer">The link may be old or mistyped. Everything we offer is below — or talk to a CA directly, free.</p>
+        <div class="sp-ctas">
+          <a href="/" class="sp-btn sp-btn-gold">Go to the homepage</a>
+          <a href="{WA}" class="sp-btn sp-btn-wa" target="_blank" rel="noopener noreferrer">{WA_ICON} WhatsApp a CA</a>
+        </div>
+      </div>
+    </header>
+    <div class="sp-body">
+      <div class="sp-wrap sp-404-grid">
+        <section class="sp-card">
+          <h2>Our services</h2>
+          <ul class="sp-related">
+{svc}
+          </ul>
+        </section>
+        <section class="sp-card">
+          <h2>Popular guides</h2>
+          <ul class="sp-related">
+{gd}
+              <li><a href="/tax-calculator">Income tax calculator →</a></li>
+          </ul>
+        </section>
+        <section class="sp-card">
+          <h2>Contact us</h2>
+          <p>Mon–Sat, 10 AM – 7 PM IST</p>
+          <a href="tel:{PHONE_E164}" class="sp-btn sp-btn-ghost">Call {PHONE_HUMAN}</a>
+          <a href="/#contact" class="sp-btn sp-btn-gold">Book a free consultation</a>
+        </section>
+      </div>
+    </div>
+  </main>
+''' + tail(WA)
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     for g in GUIDES:
@@ -288,6 +341,8 @@ def main():
         print(f"wrote guides/{g['slug']}.html  ~{words} words")
     (OUT / "index.html").write_text(render_index(), encoding="utf-8")
     print("wrote guides/index.html")
+    (ROOT / "404.html").write_text(render_404(), encoding="utf-8")
+    print("wrote 404.html")
 
 
 if __name__ == "__main__":
