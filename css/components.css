@@ -511,3 +511,7 @@
   .contact-form-card { padding: 24px 18px; }
   .footer-top-wrap { padding: 48px 0 32px; }
 }
+
+/* Contact form: spam trap + email fallback link */
+.f-botcheck { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.success-mail { display: inline-block; margin-top: 14px; font-size: 14px; color: var(--accent-hover); text-decoration: underline; }

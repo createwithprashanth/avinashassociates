@@ -6,6 +6,9 @@
 'use strict';
 
 (function initForm() {
+  const WHATSAPP_NUMBER = '919100130773';
+  const FIRM_EMAIL      = 'info@avinashandassociates.com';
+
   const form       = $('#contactForm');
   const submitBtn  = $('#submitBtn');
   const successDiv = $('#formSuccess');
@@ -53,6 +56,57 @@
     input.addEventListener('input', () => { if (input.classList.contains('error')) validateField(id); });
   });
 
+  function setLoading(on) {
+    submitBtn.disabled = on;
+    const btnText    = submitBtn.querySelector('.btn-submit-text');
+    const btnLoading = submitBtn.querySelector('.btn-submit-loading');
+    if (btnText)    btnText.style.display    = on ? 'none' : '';
+    if (btnLoading) btnLoading.style.display = on ? 'flex' : 'none';
+  }
+
+  const COPY = {
+    sent: {
+      title: 'Message sent',
+      lines: ['Our CA will contact you within 2 hours (Mon–Sat, 10 AM – 7 PM IST).', 'For anything urgent, WhatsApp us.'],
+      wa: 'Chat on WhatsApp'
+    },
+    whatsapp: {
+      title: 'Almost done — tap Send in WhatsApp',
+      lines: ['We\'ve opened WhatsApp with your details filled in. Press Send there and our CA will reply shortly.', 'WhatsApp didn\'t open? Use the button below, or email us instead.'],
+      wa: 'Open WhatsApp again'
+    },
+    failed: {
+      title: 'We couldn\'t send that — please use WhatsApp',
+      lines: ['Something went wrong sending your message. Your details are ready to send on WhatsApp or by email.'],
+      wa: 'Send on WhatsApp'
+    }
+  };
+
+  function showSuccess(mode, waUrl, mailUrl) {
+    const c = COPY[mode];
+    if (!successDiv) return;
+    const title = successDiv.querySelector('.success-title');
+    const txts  = successDiv.querySelectorAll('.success-txt');
+    const waBtn = successDiv.querySelector('.success-wa');
+    if (title) title.textContent = c.title;
+    txts.forEach((p, i) => { p.textContent = c.lines[i] || ''; p.style.display = c.lines[i] ? '' : 'none'; });
+    if (waBtn) {
+      waBtn.href = waUrl;
+      const label = [...waBtn.childNodes].reverse().find(n => n.nodeType === 3 && n.textContent.trim());
+      if (label) label.textContent = ' ' + c.wa;
+    }
+    let mail = successDiv.querySelector('.success-mail');
+    if (!mail) {
+      mail = document.createElement('a');
+      mail.className = 'success-mail';
+      successDiv.appendChild(mail);
+    }
+    mail.href = mailUrl;
+    mail.textContent = 'Or email ' + FIRM_EMAIL;
+    form.style.display = 'none';
+    successDiv.style.display = 'block';
+  }
+
   /* Submit */
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -67,17 +121,58 @@
       return;
     }
 
-    /* Show loading state */
-    submitBtn.disabled = true;
-    const btnText    = submitBtn.querySelector('.btn-submit-text');
-    const btnLoading = submitBtn.querySelector('.btn-submit-loading');
-    if (btnText)    btnText.style.display    = 'none';
-    if (btnLoading) btnLoading.style.display = 'flex';
+    const data = {
+      name:    $('#f-name').value.trim(),
+      email:   $('#f-email').value.trim(),
+      phone:   $('#f-phone').value.trim(),
+      service: $('#f-service').selectedOptions[0].textContent.trim(),
+      message: ($('#f-msg') ? $('#f-msg').value.trim() : '')
+    };
 
-    /* Simulate async submission */
-    setTimeout(() => {
-      form.style.display = 'none';
-      if (successDiv) successDiv.style.display = 'block';
-    }, 1600);
+    const summary =
+      'Hi, I would like a free consultation.\n\n' +
+      'Name: ' + data.name + '\n' +
+      'Phone: ' + data.phone + '\n' +
+      'Email: ' + data.email + '\n' +
+      'Service: ' + data.service +
+      (data.message ? '\n\n' + data.message : '');
+
+    const waUrl   = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(summary);
+    const mailUrl = 'mailto:' + FIRM_EMAIL +
+      '?subject=' + encodeURIComponent('Consultation request — ' + data.service) +
+      '&body=' + encodeURIComponent(summary);
+
+    /* Email delivery via Web3Forms when a key is configured on the form
+       (data-web3forms-key="..."); otherwise hand the enquiry to WhatsApp. */
+    const key = form.dataset.web3formsKey;
+    if (key) {
+      setLoading(true);
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: key,
+          subject: 'Website enquiry — ' + data.service + ' — ' + data.name,
+          from_name: 'avinashandassociates.com',
+          replyto: data.email,
+          botcheck: form.querySelector('[name="botcheck"]') ? form.querySelector('[name="botcheck"]').checked : false,
+          ...data
+        })
+      })
+        .then(r => r.json())
+        .then(res => {
+          if (!res.success) throw new Error(res.message || 'Submission failed');
+          showSuccess('sent', waUrl, mailUrl);
+        })
+        .catch(() => showSuccess('failed', waUrl, mailUrl))
+        .finally(() => setLoading(false));
+      return;
+    }
+
+    /* No email backend yet: open WhatsApp with the enquiry typed out.
+       window.open must run synchronously inside the submit handler, or
+       browsers block it as a pop-up. */
+    window.open(waUrl, '_blank', 'noopener');
+    showSuccess('whatsapp', waUrl, mailUrl);
   });
 })();

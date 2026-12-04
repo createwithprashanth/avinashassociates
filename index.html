@@ -2137,7 +2137,9 @@
           <!-- Right: Form -->
           <div class="contact-form-wrap scroll-slide-right">
             <div class="contact-form-card">
-              <form id="contactForm" novalidate>
+              <!-- To also receive enquiries by email, paste a free Web3Forms access key (web3forms.com, sign up with info@) into data-web3forms-key. Empty = enquiries go to WhatsApp. -->
+              <form id="contactForm" novalidate data-web3forms-key="">
+                <input type="checkbox" name="botcheck" class="f-botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
                 <div class="f-group">
                   <label for="f-name" class="f-label">Full Name <span class="f-req">*</span></label>
                   <input type="text" id="f-name" name="name" class="f-input" placeholder="Your full name" required autocomplete="name">
