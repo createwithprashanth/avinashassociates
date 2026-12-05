@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Build the service landing pages for avinashandassociates.com.
+Build the service landing pages for www.avinashassociates.com.
 
     python3 tools/build_services.py
 
@@ -21,11 +21,11 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from services_content import SERVICES, UPDATED_ISO, UPDATED_HUMAN  # noqa: E402
 
-SITE = "https://avinashandassociates.com"
+SITE = "https://www.avinashassociates.com"
 PHONE_E164 = "+919100130773"
 PHONE_HUMAN = "+91 91001 30773"
 WA = "https://wa.me/919100130773"
-EMAIL = "info@avinashandassociates.com"
+EMAIL = "info@avinashassociates.com"
 ORG_ID = SITE + "/#organization"
 
 BY_SLUG = {s["slug"]: s for s in SERVICES}

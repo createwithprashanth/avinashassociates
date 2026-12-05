@@ -20,4 +20,4 @@ User-agent: Bingbot
 Allow: /
 Disallow: /tests/
 
-Sitemap: https://avinashandassociates.com/sitemap.xml
+Sitemap: https://www.avinashassociates.com/sitemap.xml

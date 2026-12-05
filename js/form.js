@@ -7,7 +7,7 @@
 
 (function initForm() {
   const WHATSAPP_NUMBER = '919100130773';
-  const FIRM_EMAIL      = 'info@avinashandassociates.com';
+  const FIRM_EMAIL      = 'info@avinashassociates.com';
 
   const form       = $('#contactForm');
   const submitBtn  = $('#submitBtn');
@@ -153,7 +153,7 @@
         body: JSON.stringify({
           access_key: key,
           subject: 'Website enquiry — ' + data.service + ' — ' + data.name,
-          from_name: 'avinashandassociates.com',
+          from_name: 'www.avinashassociates.com',
           replyto: data.email,
           botcheck: form.querySelector('[name="botcheck"]') ? form.querySelector('[name="botcheck"]').checked : false,
           ...data

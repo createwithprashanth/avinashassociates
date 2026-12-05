@@ -199,7 +199,7 @@ GUIDES = [
         "sources": [
             ("Income Tax Department e-filing portal", INCOMETAX),
             ("Union Budget 2026-27", BUDGET),
-            ("M Avinash &amp; Associates — income tax calculator (FY 2026-27)", "https://avinashandassociates.com/tax-calculator"),
+            ("M Avinash &amp; Associates — income tax calculator (FY 2026-27)", "https://www.avinashassociates.com/tax-calculator"),
         ],
         "about": ["New tax regime", "Old tax regime", "Income tax slabs", "Tax planning"],
         "service": "itr-filing-hyderabad",
