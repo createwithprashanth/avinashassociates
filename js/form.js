@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/form.js
+   M AVINASH & ASSOCIATES — js/form.js
    Contact form validation and submit handling
    ============================================================ */
 

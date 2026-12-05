@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/overlay.js
+   M AVINASH & ASSOCIATES — js/overlay.js
    Tax Calculator Overlay — iframe slide-up panel
    ============================================================ */
 
@@ -67,5 +67,5 @@
 
 /* ── Console branding ────────────────────────────────────── */
 document.addEventListener('DOMContentLoaded', () => {
-  console.log('%cAvinash & Associates — Loaded ✓', 'color:#059669;font-family:Raleway,sans-serif;font-weight:700;font-size:14px;');
+  console.log('%cM Avinash & Associates — Loaded ✓', 'color:#059669;font-family:Raleway,sans-serif;font-weight:700;font-size:14px;');
 });

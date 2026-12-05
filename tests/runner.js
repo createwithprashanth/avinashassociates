@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — tests/runner.js
+   M AVINASH & ASSOCIATES — tests/runner.js
    Minimal browser test framework (no dependencies)
    ============================================================ */
 

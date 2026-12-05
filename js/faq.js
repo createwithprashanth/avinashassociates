@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/faq.js
+   M AVINASH & ASSOCIATES — js/faq.js
    FAQ Accordion — single open at a time
    ============================================================ */
 

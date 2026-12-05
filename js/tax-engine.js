@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/tax-engine.js
+   M AVINASH & ASSOCIATES — js/tax-engine.js
    Income Tax Computation Engine — FY 2026-27 (Tax Year 2026-27)
    Covers: New Regime, Old Regime, Capital Gains, Business/Corporate
    ============================================================ */

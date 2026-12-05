@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/utils.js
+   M AVINASH & ASSOCIATES — js/utils.js
    Shared DOM utility functions (loaded first)
    ============================================================ */
 

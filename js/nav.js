@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/nav.js
+   M AVINASH & ASSOCIATES — js/nav.js
    Preloader, Navbar scroll, Hamburger, Scroll-to-top, Smooth scroll
    ============================================================ */
 
