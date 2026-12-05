@@ -7,7 +7,7 @@
 
 (function initForm() {
   const WHATSAPP_NUMBER = '919100130773';
-  const FIRM_EMAIL      = 'info@avinashassociates.com';
+  const FIRM_EMAIL      = 'avinashca153@gmail.com';
 
   const form       = $('#contactForm');
   const submitBtn  = $('#submitBtn');

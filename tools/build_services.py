@@ -25,7 +25,7 @@ SITE = "https://www.avinashassociates.com"
 PHONE_E164 = "+919100130773"
 PHONE_HUMAN = "+91 91001 30773"
 WA = "https://wa.me/919100130773"
-EMAIL = "info@avinashassociates.com"
+EMAIL = "avinashca153@gmail.com"
 ORG_ID = SITE + "/#organization"
 
 BY_SLUG = {s["slug"]: s for s in SERVICES}
