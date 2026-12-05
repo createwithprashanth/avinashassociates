@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — tests/tax-ui.test.js
+   M AVINASH & ASSOCIATES — tests/tax-ui.test.js
    DOM / UI interaction tests for the tax calculator.
    Runs inside a hidden iframe pointing at tax-calculator.html.
    The calculator is reactive — results update on input change.

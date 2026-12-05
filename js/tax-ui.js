@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/tax-ui.js
+   M AVINASH & ASSOCIATES — js/tax-ui.js
    Tax Calculator UI — Rendering, Controllers, Init
    Depends on: tax-engine.js (must load first)
    ============================================================ */
@@ -474,6 +474,6 @@ function runBusiness() {
 
   handleEntityChange();
 
-  console.log('%cTax Calculator — Avinash & Associates ✓', 'color:#059669;font-family:Raleway,sans-serif;font-weight:700');
+  console.log('%cTax Calculator — M Avinash & Associates ✓', 'color:#059669;font-family:Raleway,sans-serif;font-weight:700');
 
 })();

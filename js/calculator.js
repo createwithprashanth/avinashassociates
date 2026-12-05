@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/calculator.js
+   M AVINASH & ASSOCIATES — js/calculator.js
    Service Fee Calculator — 3-step wizard
    ============================================================ */
 

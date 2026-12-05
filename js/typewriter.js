@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/typewriter.js
+   M AVINASH & ASSOCIATES — js/typewriter.js
    Cycling typewriter effect for the hero heading
    ============================================================ */
 

@@ -1,5 +1,5 @@
 /* ============================================================
-   AVINASH & ASSOCIATES — js/animations.js
+   M AVINASH & ASSOCIATES — js/animations.js
    Scroll reveal, Stats counters, Process timeline,
    Image zoom, About parallax, Hero card, Hero carousel, Lazy load fallback
    ============================================================ */
