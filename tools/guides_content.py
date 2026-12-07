@@ -14,6 +14,85 @@ BUDGET = "https://www.indiabudget.gov.in/"
 ITR_HELP = "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns"
 
 GUIDES = [
+    # ─────────────────────────────────────────── PF / ESI ──
+    {
+        "slug": "pf-esi-employer-checklist-social-security-code",
+        "short": "PF &amp; ESI employer checklist",
+        "eyebrow": "Payroll · PF · ESI",
+        "h1": "PF and ESI Under the Social Security Code: An Employer's Checklist for 2026-27",
+        "title": "PF &amp; ESI Rules 2026 — ₹25,000 EPF Ceiling, 50% Wage Rule, Employer Checklist | M Avinash &amp; Associates",
+        "meta": "PF and ESI now run under the Code on Social Security, 2020. The EPF wage ceiling is ₹25,000 from 17 September 2026, allowances above 50% count as wages, and payments are due by the 15th. A checklist for employers.",
+        "answer": "Since <strong>21 November 2025</strong>, PF and ESI run under the <strong>Code on Social Security, 2020</strong>. Three things matter most for employers in 2026-27: the <strong>EPF wage ceiling rose to ₹25,000 a month on 17 September 2026</strong> (from ₹15,000), so more staff must join PF; <strong>allowances above 50% of pay are now counted as wages</strong> for contributions; and both PF and ESI are still due by the <strong>15th of the following month</strong>. PF applies once you have 20 employees, ESI once you have 10.",
+        "takeaways": [
+            "PF compulsory from <strong>20 employees</strong>; ESI from <strong>10</strong>.",
+            "EPF ceiling <strong>₹25,000 a month</strong> from 17 September 2026 — check everyone earning ₹15,001–₹25,000.",
+            "ESI covers employees earning up to <strong>₹21,000</strong> (₹25,000 for persons with disabilities).",
+            "Allowances above <strong>50%</strong> of total pay are added back to wages.",
+            "Pay and file by the <strong>15th</strong> every month; late PF costs 12% a year interest plus damages.",
+        ],
+        "sections": [
+            ("at-a-glance", "PF and ESI at a glance", table(
+                ["", "EPF (Provident Fund)", "ESI (health insurance)"],
+                [
+                    ["Compulsory once you employ", "20 or more people", "10 or more people"],
+                    ["Who must be covered", "Employees earning up to ₹25,000 a month", "Employees earning up to ₹21,000 a month (₹25,000 for persons with disabilities)"],
+                    ["Employee pays", "12% of wages up to the ceiling", "0.75% of gross wages"],
+                    ["Employer pays", "12% of wages up to the ceiling", "3.25% of gross wages"],
+                    ["Due date", "15th of the following month", "15th of the following month"],
+                ],
+                "Head-counts include contract staff in most cases. Employers below the threshold can register voluntarily.",
+            )),
+            ("ceiling", "The ₹25,000 PF ceiling: who is affected", join(
+                p("Until 16 September 2026, employees who joined on more than ₹15,000 a month could stay out of PF. From <strong>17 September 2026</strong> the ceiling is <strong>₹25,000</strong>, so employees earning up to that amount must be enrolled, and contributions for people already in PF can be worked out on the higher ceiling."),
+                callout("<strong>Example.</strong> A new accountant joins on PF wages of ₹22,000 a month. Under the old ₹15,000 ceiling she could opt out. Now she must join: <strong>₹2,640</strong> a month from her pay (12%) and <strong>₹2,640</strong> from the employer. Budget for the employer share in salary offers made now."),
+            )),
+            ("wages", "The 50% rule: what counts as wages", join(
+                p("The Code uses one definition of wages for PF, ESI, gratuity and bonus. Basic pay, dearness allowance and retaining allowance are wages. Certain items — such as HRA, conveyance, overtime and commission — are excluded, <strong>but only up to 50% of total pay</strong>. Anything excluded above that 50% is added back to wages."),
+                callout("<strong>Example.</strong> Monthly pay is ₹40,000: basic ₹15,000 and allowances ₹25,000. Half of total pay is ₹20,000, so ₹5,000 of the allowances is added back. Wages for PF become <strong>₹20,000</strong>, not ₹15,000 — PF goes from ₹1,800 to <strong>₹2,400</strong> each for employee and employer."),
+                p("Salary structures built to keep basic pay low need reviewing. Getting this wrong shows up later as a damages and interest demand."),
+            )),
+            ("checklist", "Employer checklist for 2026-27", steps([
+                ("Count your workforce", "including contract and outsourced staff; once you cross 10 (ESI) or 20 (PF), register — the thresholds apply even if the count later drops"),
+                ("Register", "on the EPFO and ESIC portals with your PAN, incorporation and address documents"),
+                ("Re-check every salary", "apply the 50% wage rule and the ₹25,000 PF ceiling to each employee's pay structure"),
+                ("Enrol eligible staff", "generate a UAN and an ESI insurance number for each new joiner, and mark exits the month they leave"),
+                ("Pay and file monthly", "PF challan and ECR return, and ESI contribution, by the 15th of the following month"),
+                ("Keep records", "attendance, wage registers and contractor PF/ESI challans; you're liable if a contractor doesn't pay for staff working for you"),
+                ("Watch for notices", "inspection, damages and interest notices need a reply by the date given"),
+            ])),
+            ("late", "What late or missed payments cost", ul([
+                "<strong>Interest of 12% a year</strong> on late PF deposits, plus <strong>damages</strong> that grow with the length of the delay.",
+                "Interest and damages on late ESI contributions too.",
+                "Employees can't claim PF withdrawals or ESI medical and cash benefits until deposits are made — a fast route to staff complaints.",
+                "Contributions deducted from salary but not deposited are treated seriously and can lead to prosecution.",
+            ])),
+        ],
+        "faqs": [
+            ("Is PF compulsory for a company with 10 employees?",
+             "No. PF is compulsory from 20 employees. ESI is compulsory from 10. Smaller employers can register for PF voluntarily."),
+            ("What is the EPF wage ceiling in 2026?",
+             "₹25,000 a month from 17 September 2026, raised from ₹15,000. Employees earning up to that amount must be enrolled in PF."),
+            ("What is the ESI salary limit in 2026?",
+             "₹21,000 a month of gross wages, or ₹25,000 for persons with disabilities. The employee pays 0.75% and the employer 3.25%."),
+            ("What is the 50% wage rule?",
+             "Under the Code on Social Security, 2020, excluded allowances such as HRA and conveyance can be at most 50% of total pay. Any excess is added back to wages when PF and ESI are worked out."),
+            ("What is the due date for PF and ESI?",
+             "The 15th of the following month for both the PF challan and ECR return and the ESI contribution."),
+            ("Do the EPF and ESI Acts still apply?",
+             "They were replaced by the Code on Social Security, 2020 from 21 November 2025. The schemes, registration numbers and portals continue."),
+        ],
+        "sources": [
+            ("EPFO — Employees' Provident Fund Organisation", "https://www.epfindia.gov.in/"),
+            ("ESIC — Employees' State Insurance Corporation", "https://www.esic.gov.in/"),
+            ("Ministry of Labour and Employment — Labour Codes", "https://labour.gov.in/"),
+        ],
+        "about": ["Provident fund", "ESI", "Code on Social Security 2020", "Payroll compliance"],
+        "service": "epf-esi-registration-hyderabad",
+        "cta_title": "Not sure if the new PF rules hit your payroll?",
+        "cta_text": "We review your salary structures against the 50% rule and the ₹25,000 ceiling, register you with EPFO and ESIC, and file every month by the 15th.",
+        "wa_text": "Hi, I need help with PF and ESI for my business.",
+        "published": "2026-12-07", "modified": "2026-12-07", "modified_human": "7 December 2026",
+    },
     # ─────────────────────────────────────────── TDS ──
     {
         "slug": "tds-return-forms-138-140-144",

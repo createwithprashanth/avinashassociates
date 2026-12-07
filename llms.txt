@@ -46,6 +46,7 @@
 
 ## Guides (answer-first, dated)
 - [All guides](https://www.avinashassociates.com/guides)
+- [PF and ESI employer checklist under the Social Security Code](https://www.avinashassociates.com/guides/pf-esi-employer-checklist-social-security-code): PF and ESI 2026-27 — ₹25,000 EPF ceiling from 17 Sep 2026, 50% wage rule, thresholds, due dates
 - [TDS returns on Forms 138, 140, 144 (replacing 24Q, 26Q, 27Q)](https://www.avinashassociates.com/guides/tds-return-forms-138-140-144): TDS under the Income-tax Act 2025 — new forms, 31 January 2027 due date, Form 130/131 certificates, late fees, thresholds
 - [Income tax notices explained (143(1), 139(9), 245, 142(1), 143(2), 148A)](https://www.avinashassociates.com/guides/income-tax-notice-types-how-to-reply): Income tax notice types, reply deadlines, checking a notice is genuine (DIN), replying on e-Proceedings
 - [GSTR-9 annual return FY 2025-26 (due 31 Dec 2026)](https://www.avinashassociates.com/guides/gstr-9-annual-return-fy-2025-26): GSTR-9 for FY 2025-26 — exempt up to ₹2 crore, GSTR-9C above ₹5 crore, late fees, checklist
