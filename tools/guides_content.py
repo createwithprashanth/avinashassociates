@@ -14,6 +14,111 @@ BUDGET = "https://www.indiabudget.gov.in/"
 ITR_HELP = "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns"
 
 GUIDES = [
+    # ─────────────────────────────────────────── TDS ──
+    {
+        "slug": "tds-return-forms-138-140-144",
+        "short": "TDS returns: Forms 138, 140, 144",
+        "eyebrow": "TDS · Deadlines",
+        "h1": "TDS Returns on the New Forms 138, 140 and 144: Due Dates and What Changed",
+        "title": "TDS Return Due Date 31 January 2027 — Forms 138, 140, 144 Replace 24Q, 26Q, 27Q | M Avinash &amp; Associates",
+        "meta": "From tax year 2026-27, TDS returns use Form 138 (24Q), Form 140 (26Q), Form 144 (27Q) and Form 143 (27EQ). The October–December return is due 31 January 2027. Certificates, late fees and thresholds explained.",
+        "answer": "Under the Income-tax Act, 2025, TDS deducted from 1 April 2026 is reported on new forms: <strong>Form 138</strong> for salaries (formerly 24Q), <strong>Form 140</strong> for other payments to residents (formerly 26Q), <strong>Form 144</strong> for non-residents (formerly 27Q) and <strong>Form 143</strong> for TCS (formerly 27EQ). The return for <strong>October–December 2026 is due on 31 January 2027</strong>. Late filing costs <strong>₹200 a day</strong>, up to the amount of TDS. Tax deducted up to 31 March 2026 stays on the old forms.",
+        "takeaways": [
+            "Next due date: <strong>31 January 2027</strong> for October–December 2026.",
+            "24Q → <strong>138</strong>, 26Q → <strong>140</strong>, 27Q → <strong>144</strong>, 27EQ → <strong>143</strong>.",
+            "Form 16 → <strong>Form 130</strong>, Form 16A → <strong>Form 131</strong>.",
+            "Deposit TDS by the <strong>7th</strong> of the next month.",
+            "Returns and corrections for periods up to March 2026 still use the old forms.",
+        ],
+        "sections": [
+            ("forms", "Old form, new form", table(
+                ["What it covers", "Up to 31 March 2026", "From 1 April 2026"],
+                [
+                    ["TDS on salary — quarterly return", "Form 24Q", "<strong>Form 138</strong>"],
+                    ["TDS on other payments to residents — quarterly return", "Form 26Q", "<strong>Form 140</strong>"],
+                    ["TDS on payments to non-residents — quarterly return", "Form 27Q", "<strong>Form 144</strong>"],
+                    ["TCS — quarterly return", "Form 27EQ", "<strong>Form 143</strong>"],
+                    ["TDS on property purchase, rent by individuals, contractor payments by individuals", "Forms 26QB / 26QC / 26QD / 26QE", "<strong>Form 141</strong>"],
+                    ["Salary TDS certificate", "Form 16", "<strong>Form 130</strong>"],
+                    ["Non-salary TDS certificate", "Form 16A", "<strong>Form 131</strong>"],
+                    ["Certificate for property / rent / contractor TDS by individuals", "Forms 16B / 16C / 16D / 16E", "<strong>Form 132</strong>"],
+                    ["TCS certificate", "Form 27D", "<strong>Form 133</strong>"],
+                ],
+                "The test is the date of payment or credit, whichever is earlier. On or before 31 March 2026 = old Act and old forms, even if the return is filed later.",
+            )),
+            ("dates", "TDS due dates for tax year 2026-27", join(
+                table(
+                    ["Quarter", "Return due", "Form 131 certificate by"],
+                    [
+                        ["April – June 2026", "31 July 2026", "15 August 2026"],
+                        ["July – September 2026", "31 October 2026", "15 November 2026"],
+                        ["<strong>October – December 2026</strong>", "<strong>31 January 2027</strong>", "<strong>15 February 2027</strong>"],
+                        ["January – March 2027", "31 May 2027", "15 June 2027"],
+                    ],
+                ),
+                p("<strong>Depositing the tax:</strong> TDS deducted in a month is paid by the <strong>7th of the following month</strong>, and tax deducted in March by 30 April. Employers give employees <strong>Form 130</strong> (the new Form 16) after the January–March return is filed."),
+            )),
+            ("thresholds", "Common TDS rates and thresholds", table(
+                ["Payment (old section)", "TDS applies above", "Rate"],
+                [
+                    ["Rent of land or building (194-I)", "₹50,000 a month", "10%"],
+                    ["Rent of plant or machinery (194-I)", "₹50,000 a month", "2%"],
+                    ["Professional fees (194J)", "₹50,000 a year", "10%"],
+                    ["Technical services (194J)", "₹50,000 a year", "2%"],
+                    ["Contractors (194C)", "₹30,000 single payment or ₹1,00,000 in the year", "1% (individual/HUF), 2% (others)"],
+                    ["Interest other than on securities (194A)", "₹50,000 a year (₹1,00,000 for senior citizens)", "10%"],
+                    ["Commission or brokerage (194H)", "₹20,000 a year", "2%"],
+                ],
+                "All of these now sit in one table in section 393 of the Income-tax Act, 2025, with the thresholds carried over from the 1961 Act as revised in Budget 2025. Without a valid PAN, TDS is generally deducted at a higher rate.",
+            )),
+            ("late", "Late fees, interest and penalties", ul([
+                "<strong>Late filing fee:</strong> ₹200 a day until the return is filed, capped at the TDS amount (now section 427, formerly 234E). The return can't be filed until the fee is paid.",
+                "<strong>Interest:</strong> 1% a month if tax is deducted late, and 1.5% a month if it is deducted but paid late (as under section 201(1A) of the 1961 Act).",
+                "<strong>Penalty:</strong> ₹10,000 to ₹1 lakh for not filing or filing an incorrect return (formerly section 271H).",
+                "<strong>Expense disallowed:</strong> if TDS isn't deducted or paid, part of the expense can be disallowed when working out your business income.",
+                "<strong>Unhappy employees and vendors:</strong> their TDS credit doesn't show in Form 26AS / AIS until your return is filed correctly.",
+            ])),
+            ("mistakes", "The mistakes that cause TDS defaults", ul([
+                "<strong>Wrong or missing PAN</strong> of the employee or vendor — leads to a higher-rate demand",
+                "<strong>Challan details not matching</strong> the return — wrong BSR code, date or amount",
+                "<strong>Wrong section or payment code</strong>, now that sections 192–194 have become 392 and 393",
+                "<strong>Short deduction</strong> after the thresholds changed",
+                "<strong>Late deposit</strong> after the 7th, which creates interest demands on TRACES",
+            ])),
+            ("process", "Filing your TDS return: step by step", steps([
+                ("Collect the data", "payments, deductions and PANs for the quarter, and every challan paid"),
+                ("Check PANs", "validate each PAN on TRACES before preparing the return"),
+                ("Prepare the return", "Form 138, 140, 143 or 144, using the return preparation utility and validating the file"),
+                ("File it", "online on the income tax e-filing portal or through a TIN facilitation centre, by the due date"),
+                ("Issue certificates", "download Form 130 / 131 from TRACES and send them to employees and vendors"),
+                ("Watch for defaults", "check TRACES for a default notice after processing and file a correction return if needed"),
+            ])),
+        ],
+        "faqs": [
+            ("What is the TDS return due date for October–December 2026?",
+             "31 January 2027, a Sunday. It is filed on the new forms: Form 138 for salary, Form 140 for other payments to residents and Form 144 for non-residents."),
+            ("What replaced Form 24Q, 26Q and 27Q?",
+             "From 1 April 2026, Form 138 replaced 24Q (salary), Form 140 replaced 26Q (other payments to residents), Form 144 replaced 27Q (non-residents) and Form 143 replaced 27EQ (TCS)."),
+            ("Is Form 16 still issued?",
+             "For salary paid up to March 2026, yes. For tax year 2026-27 onwards, the salary TDS certificate is Form 130, and the non-salary certificate (formerly Form 16A) is Form 131."),
+            ("Which form do I use to correct an old TDS return?",
+             "Corrections for quarters up to January–March 2026 are filed on the old forms (24Q, 26Q, 27Q, 27EQ) under the 1961 Act. Only periods from April 2026 use the new forms."),
+            ("What is the late fee for a TDS return?",
+             "₹200 a day until the return is filed, capped at the TDS amount for that return. A penalty of ₹10,000 to ₹1 lakh can also apply if the return isn't filed or is wrong."),
+        ],
+        "sources": [
+            ("Income Tax Department e-filing portal", INCOMETAX),
+            ("TaxGuru — New TDS and TCS forms under the Income-tax Act, 2025", "https://taxguru.in/income-tax/income-tax-act-2025-tds-tcs-forms-deductor.html"),
+            ("Taxmann — Section 393 of the Income-tax Act, 2025", "https://www.taxmann.com/post/blog/section-393-income-tax-act-2025-tds"),
+            ("Income Tax Department — Form 130 FAQ", "https://www.incometaxindia.gov.in/documents/d/guest/form-130-faqs"),
+        ],
+        "about": ["TDS return", "Form 138", "Form 140", "Form 144", "Form 130", "Tax deadline"],
+        "service": "tds-return-filing-hyderabad",
+        "cta_title": "TDS return due 31 January?",
+        "cta_text": "We prepare and file Forms 138, 140 and 144, issue Form 130 and 131 certificates and clear TRACES defaults — send us your TAN on WhatsApp.",
+        "wa_text": "Hi, I need help filing my TDS return for October–December.",
+        "published": "2026-12-07", "modified": "2026-12-07", "modified_human": "7 December 2026",
+    },
     # ─────────────────────────────────────────── Notices ──
     {
         "slug": "income-tax-notice-types-how-to-reply",
