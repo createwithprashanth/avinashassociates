@@ -80,6 +80,7 @@ def tail(wa):
 
   <script src="/js/utils.js" defer></script>
   <script src="/js/nav.js" defer></script>
+  <script src="/js/track.js" defer></script>
 </body>
 </html>
 '''
@@ -321,7 +322,7 @@ def render_404():
         </section>
         <section class="sp-card">
           <h2>Contact us</h2>
-          <p>Mon–Sat, 10 AM – 7 PM IST</p>
+          <p>Mon–Sat, 11 AM – 5:30 PM IST</p>
           <a href="tel:{PHONE_E164}" class="sp-btn sp-btn-ghost">Call {PHONE_HUMAN}</a>
           <a href="/#contact" class="sp-btn sp-btn-gold">Book a free consultation</a>
         </section>

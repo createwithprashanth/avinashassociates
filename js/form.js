@@ -67,7 +67,7 @@
   const COPY = {
     sent: {
       title: 'Message sent',
-      lines: ['Our CA will contact you the same working day (Mon–Sat, 10 AM – 7 PM IST).', 'For anything urgent, WhatsApp us.'],
+      lines: ['Our CA will contact you the same working day (Mon–Sat, 11 AM – 5:30 PM IST).', 'For anything urgent, WhatsApp us.'],
       wa: 'Chat on WhatsApp'
     },
     whatsapp: {
@@ -144,6 +144,8 @@
 
     /* Email delivery via Web3Forms when a key is configured on the form
        (data-web3forms-key="..."); otherwise hand the enquiry to WhatsApp. */
+    if (window.maaTrack) window.maaTrack('generate_lead', { service: data.service });
+
     const key = form.dataset.web3formsKey;
     if (key) {
       setLoading(true);

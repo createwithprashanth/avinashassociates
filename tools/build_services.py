@@ -194,7 +194,7 @@ def footer(current: str) -> str:
             Hyderabad, Telangana 500082<br>
             <a href="tel:{PHONE_E164}">{PHONE_HUMAN}</a><br>
             <a href="mailto:{EMAIL}">{EMAIL}</a><br>
-            Mon–Sat, 10:00 AM – 7:00 PM IST
+            Mon–Sat, 11:00 AM – 5:30 PM IST
           </address>
         </div>
       </div>
@@ -319,7 +319,7 @@ def render(svc: dict) -> str:
             <address>
               M Avinash &amp; Associates<br>
               4th Floor, 401, Maruti Grandeur Building, Dwarakapuri, Punjagutta, Hyderabad 500082<br>
-              Mon–Sat, 10 AM – 7 PM · Online across India
+              Mon–Sat, 11 AM – 5:30 PM · Online across India
             </address>
           </div>
           <div class="sp-card">
@@ -350,6 +350,7 @@ def render(svc: dict) -> str:
 
   <script src="/js/utils.js" defer></script>
   <script src="/js/nav.js" defer></script>
+  <script src="/js/track.js" defer></script>
 </body>
 </html>
 '''
