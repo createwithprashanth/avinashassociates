@@ -14,6 +14,93 @@ BUDGET = "https://www.indiabudget.gov.in/"
 ITR_HELP = "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns"
 
 GUIDES = [
+    # ─────────────────────────────────────────── Tax saving ──
+    {
+        "slug": "tax-saving-checklist-before-31-march-2027",
+        "short": "Tax-saving checklist: 31 March 2027",
+        "eyebrow": "Income tax · Planning",
+        "h1": "Tax-Saving Checklist Before 31 March 2027: What to Do in Each Regime",
+        "title": "Tax Saving Before 31 March 2027 — Old &amp; New Regime Checklist (80C, NPS, 80D, LTCG) | M Avinash &amp; Associates",
+        "meta": "Last chance to save tax for tax year 2026-27 is 31 March 2027. Pick your regime first, then 80C, NPS, 80D, home loan and HRA for the old regime — and LTCG harvesting and advance tax for everyone.",
+        "answer": "To save tax for tax year 2026-27, everything must be done by <strong>31 March 2027</strong>. Start by choosing your regime: under the <strong>new regime</strong>, salary up to <strong>₹12.75 lakh</strong> is tax-free and most deductions don't apply, so investing just to save tax rarely helps. Under the <strong>old regime</strong>, use 80C (₹1.5 lakh), NPS (an extra ₹50,000), health insurance under 80D, home-loan interest and HRA. In <strong>both</strong> regimes, book up to <strong>₹1.25 lakh</strong> of tax-free long-term gains on shares and equity funds, and pay the last advance tax instalment by <strong>15 March</strong>.",
+        "takeaways": [
+            "Decide the regime first — it changes everything else on this list.",
+            "Old regime: 80C ₹1.5 lakh + NPS ₹50,000 + 80D up to ₹1 lakh + home-loan interest up to ₹2 lakh.",
+            "New regime: the main levers are the ₹75,000 standard deduction and employer NPS (up to 14% of basic + DA).",
+            "Both regimes: sell and rebuy equity to use the ₹1.25 lakh LTCG exemption before 31 March.",
+            "Last advance tax instalment: <strong>15 March 2027</strong> (100%).",
+            "Submit investment proofs to your employer on time, or too much TDS will be deducted.",
+        ],
+        "sections": [
+            ("regime", "Step 1: choose your regime", join(
+                p("For most salaried people the new regime is now cheaper. The old regime only wins when your deductions — beyond the ₹50,000 standard deduction — are larger than the break-even amount for your salary:"),
+                table(
+                    ["Gross salary", "Old regime needs deductions of more than"],
+                    [
+                        ["₹10 lakh", "₹4.5 lakh"],
+                        ["₹15 lakh", "₹5.44 lakh"],
+                        ["₹20 lakh", "₹7.08 lakh"],
+                        ["₹25 lakh and above", "₹8 lakh"],
+                    ],
+                    "From our <a href=\"/guides/new-vs-old-tax-regime-2026-27\">new vs old regime guide</a>. Check your own numbers in the <a href=\"/tax-calculator\">free tax calculator</a>.",
+                ),
+                p("If you're comfortably below the break-even, choose the new regime and skip the old-regime list below — don't lock money into investments just for a deduction you can't use."),
+            )),
+            ("old", "Step 2: old regime checklist", table(
+                ["Deduction (familiar section)", "Limit for 2026-27", "Ways to use it before 31 March"],
+                [
+                    ["80C", "₹1,50,000", "EPF (already counted from salary), PPF, ELSS mutual funds, life insurance premium, home-loan principal, children's tuition fees, 5-year tax-saving FD, NSC, Sukanya Samriddhi"],
+                    ["80CCD(1B) — NPS", "₹50,000 extra", "Your own contribution to an NPS Tier-I account, over and above 80C"],
+                    ["80D — health insurance", "₹25,000 self and family (₹50,000 if senior) + ₹25,000 parents (₹50,000 if senior)", "Premiums paid by any mode other than cash; preventive health check-ups up to ₹5,000 within the limit"],
+                    ["Home-loan interest", "₹2,00,000 (self-occupied house)", "Get the interest certificate from your lender"],
+                    ["HRA", "Least of three formula amounts", "Collect rent receipts; landlord's PAN if rent is above ₹1 lakh a year"],
+                    ["80E — education loan interest", "No limit (8 years)", "Interest paid during the year"],
+                    ["80G — donations", "50% or 100% of the donation", "Donate by cheque, card or UPI; cash donations above ₹2,000 don't qualify"],
+                    ["80TTA / 80TTB — savings interest", "₹10,000 (₹50,000 for senior citizens, including FD interest)", "Automatic — just claim it"],
+                ],
+                "The Income-tax Act, 2025 gives these deductions new section numbers from tax year 2026-27; we use the familiar names. The limits shown are those in our tax calculator for 2026-27.",
+            )),
+            ("both", "Step 3: things that save tax in either regime", ul([
+                "<strong>Harvest long-term gains:</strong> gains on listed shares and equity mutual funds held over a year are tax-free up to ₹1.25 lakh a year. If you have unrealised gains, sell enough to use the limit and buy back — the higher purchase price cuts future tax.",
+                "<strong>Book losses to offset gains:</strong> selling loss-making investments before 31 March lets the loss reduce this year's taxable capital gains.",
+                "<strong>Employer NPS:</strong> ask your employer to route part of your salary into NPS. Up to 14% of basic + DA is deductible in the new regime (10% in the old). Easiest to set up for the next year.",
+                "<strong>Pay advance tax by 15 March:</strong> the last instalment brings you to 100% of the year's tax. Missing it costs 1% a month interest; see our <a href=\"/guides/advance-tax-due-date-december-2026\">advance tax guide</a>.",
+                "<strong>Give proofs to your employer:</strong> most employers ask in January–February. Miss it and extra TDS is deducted — you'll get it back as a refund, but only months later.",
+            ])),
+            ("avoid", "Common last-minute mistakes", ul([
+                "Buying an insurance policy only to fill 80C — check the cover and the returns first.",
+                "Investing in the old-regime products and then choosing the new regime when you file.",
+                "Forgetting ELSS has a 3-year lock-in and tax-saving FDs a 5-year lock-in.",
+                "Paying health insurance premiums in cash — they don't qualify for 80D.",
+                "Leaving the PPF account without the minimum ₹500 deposit for the year, which makes it inactive.",
+            ])),
+        ],
+        "faqs": [
+            ("What is the last date to save tax for tax year 2026-27?",
+             "31 March 2027. Investments, premiums and donations must be paid by then to count for tax year 2026-27. The last advance tax instalment is due on 15 March 2027."),
+            ("Can I save tax under the new regime?",
+             "Only in a few ways: the ₹75,000 standard deduction for salaried people, employer NPS contributions up to 14% of basic + DA, and the ₹1.25 lakh exemption on long-term equity gains. 80C, 80D, HRA and home-loan interest on a self-occupied house don't apply."),
+            ("How much tax can I save under 80C?",
+             "80C allows up to ₹1.5 lakh of deductions in the old regime. At the 30% slab that saves up to ₹46,800 including cess; at the 20% slab, ₹31,200."),
+            ("Is NPS deduction over and above 80C?",
+             "Yes. Your own NPS contribution gets an extra ₹50,000 under 80CCD(1B) in the old regime, on top of the ₹1.5 lakh 80C limit."),
+            ("What is tax harvesting?",
+             "Selling equity shares or mutual funds to realise up to ₹1.25 lakh of long-term gains tax-free each year, then buying back. It works in both regimes and raises your purchase cost for the future."),
+            ("Did the Income-tax Act, 2025 change 80C and 80D?",
+             "It renumbered them from tax year 2026-27, but the deductions and limits used here are unchanged. Budget 2027 may change rules for 2027-28 onwards; we'll update this guide after it."),
+        ],
+        "sources": [
+            ("Income Tax Department e-filing portal", INCOMETAX),
+            ("Union Budget", BUDGET),
+            ("M Avinash &amp; Associates — income tax calculator (2026-27)", "https://www.avinashassociates.com/tax-calculator"),
+        ],
+        "about": ["Tax saving", "Section 80C", "Section 80D", "NPS", "Tax harvesting", "New tax regime"],
+        "service": "itr-filing-hyderabad",
+        "cta_title": "Want a tax plan before 31 March?",
+        "cta_text": "Send us your salary slip and investments on WhatsApp — our CA will tell you which regime to pick and what's worth doing before the deadline.",
+        "wa_text": "Hi, I'd like help planning my tax before 31 March.",
+        "published": "2026-12-07", "modified": "2026-12-07", "modified_human": "7 December 2026",
+    },
     # ─────────────────────────────────────────── Company registration ──
     {
         "slug": "private-limited-company-registration-hyderabad",
