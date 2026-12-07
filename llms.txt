@@ -22,6 +22,11 @@
 - ROC / MCA compliance — annual filings (AOC-4, MGT-7), director KYC, event-based filings
 - Trademark & IP — trademark search, filing and objections
 - Business advisory — accounting, payroll compliance, NGO compliance, financial planning
+- EPF & ESI — registration, monthly PF/ESI returns, inspections
+- TDS returns — quarterly Forms 138/140/144 (formerly 24Q/26Q/27Q), certificates, TRACES defaults
+- Income tax notices — replies, scrutiny and reassessment support
+- MSME & Startup India — Udyam registration, DPIIT recognition
+- Proprietorship & partnership firms — partnership deed, Registrar of Firms (Telangana), GST, Udyam, shop licence
 
 ## Service pages (detailed, answer-first)
 - [ITR filing in Hyderabad](https://www.avinashassociates.com/itr-filing-hyderabad): who must file, ITR forms, FY 2025-26 due dates, new vs old regime, fees
@@ -32,6 +37,12 @@
 - [ROC compliance](https://www.avinashassociates.com/roc-compliance-hyderabad): annual MCA calendar (AOC-4, MGT-7, LLP Form 8/11), event filings, penalties
 - [Trademark registration](https://www.avinashassociates.com/trademark-registration-hyderabad): search, TM-A filing, ₹4,500/₹9,000 government fee, objections, timeline
 - [Business advisory & virtual CFO](https://www.avinashassociates.com/business-advisory-hyderabad): bookkeeping, payroll, virtual CFO, Udyam and Startup India, fees
+- [GST return filing](https://www.avinashassociates.com/gst-return-filing-hyderabad): GSTR-1/3B due dates for Telangana (11th, 20th, QRMP 22nd), IMS, locked GSTR-3B, 3-year limit, late fees, fees
+- [EPF & ESI registration](https://www.avinashassociates.com/epf-esi-registration-hyderabad): PF from 20 employees, ESI from 10, ₹25,000 EPF wage ceiling (from 17 Sep 2026), ₹21,000 ESI ceiling, due by the 15th
+- [TDS return filing](https://www.avinashassociates.com/tds-return-filing-hyderabad): Forms 138/140/144/143 under the Income-tax Act 2025, quarterly due dates, ₹200/day late fee
+- [Income tax notice reply](https://www.avinashassociates.com/income-tax-notice-reply-hyderabad): common notices (143(1), 139(9), 245, 142(1), 143(2), 148), reply deadlines, fees
+- [MSME (Udyam) & Startup India](https://www.avinashassociates.com/msme-udyam-startup-india-registration): 2025 MSME limits, free Udyam registration, DPIIT ₹200 crore turnover limit
+- [Proprietorship & partnership firm registration](https://www.avinashassociates.com/partnership-proprietorship-registration-hyderabad): how to set up each in Telangana, why register a partnership firm, tax
 
 ## Guides (answer-first, dated)
 - [All guides](https://www.avinashassociates.com/guides)

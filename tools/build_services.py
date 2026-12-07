@@ -93,8 +93,8 @@ def schema(svc: dict) -> str:
             "isPartOf": {"@id": SITE + "/#website"},
             "about": {"@id": url + "#service"},
             "publisher": {"@id": ORG_ID},
-            "datePublished": UPDATED_ISO,
-            "dateModified": UPDATED_ISO,
+            "datePublished": svc.get("published_iso", UPDATED_ISO),
+            "dateModified": svc.get("updated_iso", UPDATED_ISO),
             "breadcrumb": {"@id": url + "#breadcrumb"},
             "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".sp-h1", ".sp-answer"]},
         },
@@ -199,7 +199,7 @@ def footer(current: str) -> str:
         </div>
       </div>
       <div class="sp-footer-bottom">
-        <p>This page gives general information, current as of {UPDATED_HUMAN}. Tax and company law change often — please consult a Chartered Accountant before acting on it.</p>
+        <p>This page gives general information, current as of {BY_SLUG[current].get("updated_human", UPDATED_HUMAN) if current in BY_SLUG else UPDATED_HUMAN}. Tax and company law change often — please consult a Chartered Accountant before acting on it.</p>
         <p>&copy; 2026 M Avinash &amp; Associates. All rights reserved.</p>
       </div>
     </div>
@@ -245,7 +245,7 @@ def render(svc: dict) -> str:
   <meta property="og:title" content="{svc["title"]}">
   <meta property="og:description" content="{svc["meta"]}">
   <meta property="og:image" content="{SITE}/images/og-image.jpg">
-  <meta property="article:modified_time" content="{UPDATED_ISO}">
+  <meta property="article:modified_time" content="{svc.get("updated_iso", UPDATED_ISO)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{svc["title"]}">
   <meta name="twitter:description" content="{svc["meta"]}">
@@ -302,7 +302,7 @@ def render(svc: dict) -> str:
 {faqs}
           </section>
 
-          <p class="sp-meta">Last updated {UPDATED_HUMAN} by the team at M Avinash &amp; Associates, Chartered Accountants, Punjagutta, Hyderabad. Fees shown are indicative professional fees; government fees, stamp duty and taxes are extra unless stated.</p>
+          <p class="sp-meta">Last updated {svc.get("updated_human", UPDATED_HUMAN)} by the team at M Avinash &amp; Associates, Chartered Accountants, Punjagutta, Hyderabad. Fees shown are indicative professional fees; government fees, stamp duty and taxes are extra unless stated.</p>
         </article>
 
         <aside class="sp-aside" aria-label="Contact and related services">
