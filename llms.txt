@@ -46,6 +46,7 @@
 
 ## Guides (answer-first, dated)
 - [All guides](https://www.avinashassociates.com/guides)
+- [Income tax notices explained (143(1), 139(9), 245, 142(1), 143(2), 148A)](https://www.avinashassociates.com/guides/income-tax-notice-types-how-to-reply): Income tax notice types, reply deadlines, checking a notice is genuine (DIN), replying on e-Proceedings
 - [GSTR-9 annual return FY 2025-26 (due 31 Dec 2026)](https://www.avinashassociates.com/guides/gstr-9-annual-return-fy-2025-26): GSTR-9 for FY 2025-26 — exempt up to ₹2 crore, GSTR-9C above ₹5 crore, late fees, checklist
 - [Advance tax due 15 December 2026 (75% instalment, interest, how to pay)](https://www.avinashassociates.com/guides/advance-tax-due-date-december-2026): Advance tax for tax year 2026-27 — 15 December instalment, section 425 interest, how to pay online
 - [ITR due dates for FY 2025-26 (belated by 31 Dec 2026, revised by 31 Mar 2027, advance tax)](https://www.avinashassociates.com/guides/itr-due-dates-2026): ITR due dates for FY 2025-26 (belated by 31 Dec 2026, revised by 31 Mar 2027, advance tax)

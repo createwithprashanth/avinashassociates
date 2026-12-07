@@ -14,6 +14,100 @@ BUDGET = "https://www.indiabudget.gov.in/"
 ITR_HELP = "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns"
 
 GUIDES = [
+    # ─────────────────────────────────────────── Notices ──
+    {
+        "slug": "income-tax-notice-types-how-to-reply",
+        "short": "Income tax notices explained",
+        "eyebrow": "Income tax · Notices",
+        "h1": "Income Tax Notices Explained: What Each One Means and How to Reply",
+        "title": "Income Tax Notice Types — 143(1), 139(9), 245, 142(1), 143(2), 148 — and How to Reply | M Avinash &amp; Associates",
+        "meta": "Got an income tax notice? What 143(1), 139(9), 245, 142(1), 143(2), 148A and 156 notices mean, how long you have to reply, how to check a notice is genuine and how to respond online.",
+        "answer": "Most income tax notices are routine and can be resolved online. A <strong>143(1) intimation</strong> is sent after every return is processed; a <strong>139(9)</strong> notice means your return is defective and must be fixed within <strong>15 days</strong>; a <strong>245</strong> notice proposes to adjust a refund against an old demand (reply in <strong>30 days</strong>). Scrutiny (<strong>143(2)</strong>, <strong>142(1)</strong>) and reassessment (<strong>148A</strong>) notices are more serious and need a documented reply by the date stated. Every genuine notice carries a <strong>Document Identification Number (DIN)</strong> you can verify on the e-filing portal, and you reply under <strong>Pending Actions → e-Proceedings</strong>.",
+        "takeaways": [
+            "Check the deadline first — it is usually 15 or 30 days, or the date written in the notice.",
+            "Verify the DIN on the e-filing portal before acting; the department never asks for OTPs or bank PINs.",
+            "Reply online under Pending Actions → e-Proceedings. A submitted reply can't be edited, so get it right first time.",
+            "Ignoring a scrutiny notice can lead to a best-judgment assessment and a ₹10,000 penalty for non-compliance.",
+            "Notices for years up to AY 2026-27 still run under the Income-tax Act, 1961.",
+        ],
+        "sections": [
+            ("types", "Common income tax notices at a glance", table(
+                ["Notice (1961 Act section)", "What it means", "Time to reply", "How serious"],
+                [
+                    ["<strong>143(1)</strong> intimation", "Your return was processed. Shows refund, nil, or a demand", "None, unless it shows a demand or an adjustment", "Low"],
+                    ["<strong>143(1)(a)</strong> proposed adjustment", "The system wants to change your income, e.g. AIS / 26AS mismatch", "30 days", "Low–medium"],
+                    ["<strong>139(9)</strong> defective return", "Your return has an error and will be treated as invalid", "15 days", "Medium"],
+                    ["<strong>245</strong> refund adjustment", "The department wants to set your refund against an old demand", "30 days", "Low–medium"],
+                    ["<strong>156</strong> demand notice", "Tax, interest or penalty is payable", "30 days to pay or dispute", "Medium"],
+                    ["<strong>133(6)</strong> information request", "The officer wants details of a transaction", "As stated", "Medium"],
+                    ["<strong>142(1)</strong> inquiry", "File a return or produce documents for assessment", "As stated", "High"],
+                    ["<strong>143(2)</strong> scrutiny", "Your return is selected for detailed (faceless) assessment", "As stated", "High"],
+                    ["<strong>148A</strong> show-cause / <strong>148</strong> reassessment", "The department believes income escaped tax in an earlier year", "As stated, often 7–30 days", "High"],
+                ],
+                "For tax years from 2026-27 onwards, notices are issued under the Income-tax Act, 2025, with new section numbers (reassessment, for example, is section 280). The types and the way you reply stay the same.",
+            )),
+            ("genuine", "First: check the notice is genuine", join(
+                p("Fake tax-refund and notice messages are common. Before you click any link or pay anything:"),
+                ul([
+                    "Every genuine notice, order or letter carries a <strong>DIN</strong> (Document Identification Number).",
+                    "On the <a href=\"https://www.incometax.gov.in/iec/foportal/help/how-to-authenticate-notice\" rel=\"noopener\" target=\"_blank\">e-filing portal</a>, use <strong>Authenticate notice/order issued by ITD</strong> — no login needed. Search by DIN, or by PAN, document type, assessment year and date.",
+                    "Log in yourself (type incometax.gov.in, don't use the link in the message) and check <strong>Pending Actions → e-Proceedings</strong>. A real notice will be there.",
+                    "The department never asks for OTPs, card PINs or passwords by phone, SMS or email.",
+                ]),
+            )),
+            ("reply", "How to reply to each notice", join(
+                p("<strong>143(1) intimation with a demand.</strong> Compare it with your return line by line. If the department is right, pay through e-Pay Tax. If it's wrong — often TDS not matched, or a deduction disallowed — file a <strong>rectification request under section 154</strong> or respond to the demand as \"disagree\" with reasons."),
+                p("<strong>143(1)(a) proposed adjustment.</strong> You get 30 days to agree or disagree before it's made. If AIS shows income that isn't yours, or is already in your return under a different head, disagree and explain. If you missed the income, agree — or file a revised return if the time limit allows."),
+                p("<strong>139(9) defective return.</strong> The notice lists the error code (e.g. tax payable but not paid, wrong ITR form, business income without a balance sheet). Fix it by filing a corrected return <em>in response to</em> the notice within 15 days. If you don't, the return is treated as never filed."),
+                p("<strong>245 refund adjustment.</strong> Check whether the old demand is real. Many date back years and were already paid or wrongly raised. Respond agree, disagree or partly agree with proof, within 30 days."),
+                p("<strong>142(1), 143(2) and 133(6).</strong> These need documents: bank statements, purchase and sale deeds, capital gains statements, rent receipts, books of account. Reply in full by the date given, through e-Proceedings, and ask for an adjournment in time if you need one. Hearings are faceless — done online, with a video hearing on request."),
+                p("<strong>148A show-cause.</strong> This is your chance to stop a reassessment before it starts. Reply with evidence that the income was disclosed, explained or below the limit. If the officer still issues a section 148 notice, you must file a return for that year within the time given."),
+            )),
+            ("why", "Why people get notices", ul([
+                "Income in AIS or Form 26AS — interest, dividends, share or mutual fund sales, rent with TDS — missing from the return",
+                "High-value transactions: large cash deposits, property purchases or sales, big credit-card spends, foreign remittances",
+                "Deductions, HRA or exemptions claimed without proof, or claimed under the new regime where they aren't allowed",
+                "TDS claimed that doesn't appear in Form 26AS",
+                "Return not filed despite income above the limit, or filed under the wrong ITR form",
+            ])),
+            ("ignore", "What happens if you ignore a notice", ul([
+                "<strong>Best-judgment assessment</strong> (section 144): the officer decides your income on the information they have, usually against you.",
+                "<strong>Penalty of ₹10,000</strong> for each failure to comply with a 142(1) or 143(2) notice (section 272A).",
+                "<strong>Under-reporting penalty</strong> of 50% of the tax on the extra income, or <strong>200%</strong> if it is treated as misreporting (section 270A).",
+                "<strong>Refunds held back</strong> or adjusted against the demand.",
+                "For an unpaid demand, recovery action — including attaching your bank account.",
+            ])),
+            ("time-limit", "How far back can the department go?", p(
+                "Under the rules in force since 1 September 2024, a reassessment can generally be opened only within <strong>3 years</strong> from the end of the assessment year, or within <strong>5 years</strong> if the income that escaped tax is <strong>₹50 lakh or more</strong>. Notices for older years should be checked against these limits — sometimes the right reply is that the notice is time-barred.",
+            )),
+        ],
+        "faqs": [
+            ("How do I know if an income tax notice is genuine?",
+             "Check its DIN (Document Identification Number) using 'Authenticate notice/order issued by ITD' on the e-filing portal, and log in to see if it appears under Pending Actions → e-Proceedings. The department never asks for OTPs or PINs."),
+            ("How many days do I have to reply to an income tax notice?",
+             "15 days for a defective return notice under 139(9), 30 days for a proposed adjustment under 143(1)(a) or a refund adjustment under 245, and the date stated in the notice for scrutiny, inquiry and reassessment notices."),
+            ("Is a 143(1) intimation a notice?",
+             "It's an intimation sent after your return is processed. It needs action only if it shows a demand or an adjustment you disagree with."),
+            ("What if I miss the deadline for a notice reply?",
+             "Reply as soon as possible anyway — late replies are often still considered. For scrutiny notices, missing the date can lead to a best-judgment assessment and a ₹10,000 penalty, so ask for an adjournment before the deadline if you need more time."),
+            ("Can I reply to an income tax notice myself?",
+             "Yes, through e-Proceedings on the e-filing portal. Simple adjustments and defective returns are often handled by taxpayers themselves. For scrutiny, reassessment or large demands, a CA's reply usually saves tax and time."),
+            ("Where do I see income tax notices online?",
+             "Log in to incometax.gov.in and go to Pending Actions → e-Proceedings. Notices are also emailed and sent by SMS to the contact details in your profile."),
+        ],
+        "sources": [
+            ("Income Tax Department — Respond to e-Proceedings", "https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings"),
+            ("Income Tax Department — Authenticate notice/order issued by ITD", "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/authenticate-noticeorder-issued-itd-UM"),
+            ("Income Tax Department — Respond to outstanding demand", "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/response-outstanding-demand-UM"),
+            ("Income Tax Department — Section 149 (time limit for reassessment)", "https://www.incometaxindia.gov.in/w/section-149-63"),
+        ],
+        "about": ["Income tax notice", "Section 143(1)", "Section 139(9)", "Section 148", "e-Proceedings"],
+        "service": "income-tax-notice-reply-hyderabad",
+        "cta_title": "Got a notice? Send us a photo",
+        "cta_text": "Our CA will tell you what it means, the deadline and what to do — usually the same working day.",
+        "wa_text": "Hi, I received an income tax notice and need help.",
+        "published": "2026-12-07", "modified": "2026-12-07", "modified_human": "7 December 2026",
+    },
     # ─────────────────────────────────────────── GSTR-9 ──
     {
         "slug": "gstr-9-annual-return-fy-2025-26",
