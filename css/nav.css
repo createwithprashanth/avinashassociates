@@ -198,3 +198,10 @@
   transition: background .2s, color .2s;
 }
 .mob-social:hover { background: rgba(255,255,255,.18); color: white; }
+
+/* Keep menu items on one line; tighten spacing on small desktops */
+.nav-link { white-space: nowrap; }
+@media (max-width: 1240px) {
+  .nav-link { padding: 6px 8px; font-size: 13.5px; }
+  .btn-consultation { padding: 10px 16px; white-space: nowrap; }
+}

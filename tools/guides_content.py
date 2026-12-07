@@ -14,6 +14,103 @@ BUDGET = "https://www.indiabudget.gov.in/"
 ITR_HELP = "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns"
 
 GUIDES = [
+    # ─────────────────────────────────────────── GSTR-9 ──
+    {
+        "slug": "gstr-9-annual-return-fy-2025-26",
+        "short": "GSTR-9 for FY 2025-26",
+        "eyebrow": "GST · Deadlines",
+        "h1": "GSTR-9 Annual Return for FY 2025-26: Due 31 December 2026 — Who Files and a Checklist",
+        "title": "GSTR-9 Due Date FY 2025-26 (31 Dec 2026) — Who Must File, Late Fee &amp; Checklist | M Avinash &amp; Associates",
+        "meta": "GSTR-9 for FY 2025-26 is due on 31 December 2026. Exempt up to ₹2 crore turnover; GSTR-9C above ₹5 crore. Late fees, the tables that trip people up, and a filing checklist.",
+        "answer": "The GSTR-9 annual return for FY 2025-26 (April 2025 to March 2026) is due on <strong>Thursday, 31 December 2026</strong>. You don't have to file it if your aggregate turnover for the year was <strong>₹2 crore or less</strong>. Above <strong>₹5 crore</strong> you must also file <strong>GSTR-9C</strong>, a self-certified reconciliation of your books with your returns. Filing late costs a daily fee — <strong>₹50 to ₹200 a day</strong> depending on turnover — until both forms are in.",
+        "takeaways": [
+            "Due <strong>31 December 2026</strong> for FY 2025-26.",
+            "Optional if aggregate turnover is <strong>up to ₹2 crore</strong>.",
+            "<strong>GSTR-9C</strong> too if turnover is above ₹5 crore — self-certified, no CA audit needed.",
+            "The portal opens GSTR-9 only after every GSTR-1 and GSTR-3B for the year is filed.",
+            "Late fee runs until GSTR-9 <em>and</em> GSTR-9C are both filed.",
+            "Composition dealers file GSTR-4 instead, not GSTR-9.",
+        ],
+        "sections": [
+            ("who", "Who must file GSTR-9 for FY 2025-26?", table(
+                ["Aggregate turnover in FY 2025-26", "GSTR-9", "GSTR-9C"],
+                [
+                    ["Up to ₹2 crore", "Optional", "Not required"],
+                    ["₹2 crore – ₹5 crore", "<strong>Required</strong>", "Not required"],
+                    ["Above ₹5 crore", "<strong>Required</strong>", "<strong>Required</strong> (self-certified)"],
+                ],
+                "Aggregate turnover is counted across all your GST registrations on the same PAN, all-India. The ₹2 crore exemption comes from CBIC Notification 15/2025-Central Tax, which applies from FY 2024-25 onwards.",
+            )),
+            ("not", "Who doesn't file GSTR-9", ul([
+                "<strong>Composition dealers</strong> — they file the annual GSTR-4 instead",
+                "Casual taxable persons and non-resident taxable persons",
+                "Input service distributors (ISD)",
+                "Government departments and others registered only to deduct TDS or collect TCS under GST",
+            ])),
+            ("late", "Late fee if you miss 31 December", join(
+                table(
+                    ["Aggregate turnover", "Late fee per day (CGST + SGST)", "Maximum"],
+                    [
+                        ["Up to ₹5 crore", "₹50", "0.04% of turnover in the State"],
+                        ["₹5 crore – ₹20 crore", "₹100", "0.04% of turnover in the State"],
+                        ["Above ₹20 crore", "₹200", "0.5% of turnover in the State"],
+                    ],
+                    "Under section 47(2) of the CGST Act, as reduced for FY 2022-23 onwards by Notification 07/2023-Central Tax.",
+                ),
+                p("The fee runs from 1 January 2027 until the <strong>complete</strong> annual return is filed. Where GSTR-9C applies, that means both forms: the GST portal works it out automatically, partly when you file GSTR-9 and the rest when you file GSTR-9C (Circular 246/03/2025-GST)."),
+                callout("<strong>Example.</strong> A Hyderabad trader with ₹3 crore turnover files GSTR-9 on 20 January 2027, 20 days late. Late fee = 20 × ₹50 = <strong>₹1,000</strong> (well under the ₹12,000 cap). Small, but avoidable — and notices often follow late annual returns."),
+            )),
+            ("tables", "The tables that cause the most mistakes", join(
+                p("Since FY 2024-25 the GST Network has changed how several tables fill in. The same structure applies to FY 2025-26 unless the form is amended:"),
+                ul([
+                    "<strong>Table 8A</strong> comes from your <strong>GSTR-2B</strong>, not GSTR-2A. It includes FY 2025-26 invoices your suppliers uploaded late, up to October 2026, and leaves out earlier-year invoices that appeared in 2025-26.",
+                    "<strong>Table 6A1</strong> holds input tax credit of the <em>previous</em> year claimed this year, so it no longer creates a false difference in Table 6J.",
+                    "<strong>Table 6H</strong> is for credit reversed under rules 37/37A (supplier not paid in 180 days) and claimed again.",
+                    "<strong>Table 8C and Table 13</strong> are for credit of FY 2025-26 that you first claimed in the next year's GSTR-3B.",
+                    "<strong>Table 8H1</strong> is for IGST on imports made in FY 2025-26 but claimed in the next year.",
+                    "Amendments made through <strong>GSTR-1A</strong> are now picked up in Tables 4 and 5.",
+                ]),
+                p("Wrong entries here are the most common reason for differences that lead to GST notices, so reconcile before you file."),
+            )),
+            ("checklist", "GSTR-9 filing checklist", steps([
+                ("File every pending GSTR-1 and GSTR-3B", "for April 2025 to March 2026 — the portal won't open GSTR-9 until you do"),
+                ("Match sales", "books vs GSTR-1 / GSTR-1A vs GSTR-3B, month by month, including credit and debit notes"),
+                ("Match input tax credit", "books vs GSTR-3B vs GSTR-2B; download the <em>Table 8A document details</em> Excel from the GSTR-9 dashboard"),
+                ("Sort credit into the right tables", "6A1 (previous year), 6H (reclaimed), 7 (reversed), 8C/13 (claimed next year)"),
+                ("Pay any short-paid tax", "through DRC-03 before filing, with interest, rather than waiting for a notice"),
+                ("Fill HSN summaries", "Tables 17 and 18; the dashboard has a download that pre-arranges your GSTR-1 HSN data"),
+                ("File with DSC or EVC", "and file GSTR-9C as well if turnover is above ₹5 crore"),
+            ])),
+            ("time-bar", "Can you file an old GSTR-9 later?", p(
+                "Not indefinitely. Since July 2025, GST returns — including the annual return — cannot be filed once <strong>three years</strong> have passed from their due date. FY 2025-26 can be filed until December 2029, but late fees build up every day, so file now.",
+            )),
+        ],
+        "faqs": [
+            ("What is the due date of GSTR-9 for FY 2025-26?",
+             "31 December 2026, for both GSTR-9 and GSTR-9C. No extension had been announced as of 7 December 2026."),
+            ("Is GSTR-9 mandatory for turnover below ₹2 crore?",
+             "No. Businesses with aggregate turnover of up to ₹2 crore in the year are exempt from filing GSTR-9 (Notification 15/2025-Central Tax, from FY 2024-25 onwards). They may still file voluntarily."),
+            ("Who has to file GSTR-9C?",
+             "Registered persons with aggregate turnover above ₹5 crore in the financial year. It is a self-certified reconciliation statement; a CA's audit certificate is no longer required."),
+            ("What is the late fee for GSTR-9?",
+             "₹50 a day for turnover up to ₹5 crore, ₹100 a day for ₹5–20 crore (both capped at 0.04% of State turnover), and ₹200 a day above ₹20 crore (capped at 0.5%). It runs until both GSTR-9 and GSTR-9C (if applicable) are filed."),
+            ("Do composition dealers file GSTR-9?",
+             "No. Composition taxpayers file the annual return in Form GSTR-4 instead."),
+            ("Why can't I see GSTR-9 on the GST portal?",
+             "The portal enables GSTR-9 only after all GSTR-1 and GSTR-3B returns for the financial year have been filed. File the pending returns first."),
+        ],
+        "sources": [
+            ("GSTN — Consolidated FAQ on GSTR-9/9C (Table 8A, 6A1, 8H1, late fee with GSTR-9C)", "https://tutorial.gst.gov.in/downloads/news/combined_faq_on_gstr_9_and_9c_17122025.pdf"),
+            ("GST portal", GSTN),
+            ("ClearTax — GSTR-9 annual return (due date, exemption, who files)", "https://www.cleartax.com/in/gstr-9-annual-return"),
+        ],
+        "about": ["GSTR-9", "GSTR-9C", "GST annual return", "Tax deadline"],
+        "service": "gst-return-filing-hyderabad",
+        "cta_title": "Need GSTR-9 filed before 31 December?",
+        "cta_text": "We reconcile your GSTR-1, 3B and 2B with your books and file GSTR-9 and 9C — send us your GSTIN on WhatsApp to start.",
+        "wa_text": "Hi, I need help filing GSTR-9 for FY 2025-26.",
+        "published": "2026-12-07", "modified": "2026-12-07", "modified_human": "7 December 2026",
+    },
     # ─────────────────────────────────────────── Advance tax ──
     {
         "slug": "advance-tax-due-date-december-2026",

@@ -130,7 +130,7 @@ WA_ICON = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" 
 
 def nav() -> str:
     links = [("/#home", "Home"), ("/#services", "Services"), ("/#about", "About"),
-             ("/#why-us", "Why Us"), ("/#process", "Process"), ("/#contact", "Contact")]
+             ("/#why-us", "Why Us"), ("/#process", "Process"), ("/#contact", "Contact"), ("/guides", "Guides")]
     desk = "\n".join(f'        <li><a href="{h}" class="nav-link">{t}</a></li>' for h, t in links)
     mob = "\n".join(f'      <li><a href="{h}" class="mobile-nav-link" style="--i:{i}">{t}</a></li>'
                     for i, (h, t) in enumerate(links))
@@ -160,7 +160,7 @@ def nav() -> str:
   <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
     <ul class="mobile-nav-links" role="list">
 {mob}
-      <li><a href="/tax-calculator" class="mobile-nav-link" style="--i:6">Tax Calculator</a></li>
+      <li><a href="/tax-calculator" class="mobile-nav-link" style="--i:7">Tax Calculator</a></li>
     </ul>
     <a href="/#contact" class="mobile-cta-btn">Free Consultation</a>
   </div>'''
