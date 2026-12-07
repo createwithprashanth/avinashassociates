@@ -14,6 +14,102 @@ BUDGET = "https://www.indiabudget.gov.in/"
 ITR_HELP = "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns"
 
 GUIDES = [
+    # ─────────────────────────────────────────── Advance tax ──
+    {
+        "slug": "advance-tax-due-date-december-2026",
+        "short": "Advance tax: 15 December 2026",
+        "eyebrow": "Income tax · Deadlines",
+        "h1": "Advance Tax Due 15 December 2026: How Much to Pay and How to Pay It",
+        "title": "Advance Tax Due Date 15 December 2026 — 75% Instalment, Interest &amp; How to Pay | M Avinash &amp; Associates",
+        "meta": "The third advance tax instalment for tax year 2026-27 is due on Tuesday 15 December 2026: 75% of the year's tax. Who must pay, how to work it out, interest on shortfalls and how to pay online.",
+        "answer": "The third advance tax instalment for tax year 2026-27 is due on <strong>Tuesday, 15 December 2026</strong>. By then you must have paid <strong>75% of your estimated tax for the year</strong>, after TDS. Advance tax applies if your tax after TDS is <strong>₹10,000 or more</strong>. A shortfall costs <strong>1% a month for three months</strong> on the amount short. The rules now sit in sections 403–408 of the Income-tax Act, 2025, but the dates, rates and interest are unchanged.",
+        "takeaways": [
+            "Due <strong>15 December 2026</strong>: 75% of the year's tax, counting what you paid in June and September.",
+            "Only if your tax after TDS is <strong>₹10,000 or more</strong> for the year.",
+            "Shortfall interest: <strong>1% a month for 3 months</strong> (section 425, formerly 234C).",
+            "Resident senior citizens (60+) with no business or professional income don't pay advance tax.",
+            "Presumptive-scheme businesses and professionals pay it all by <strong>15 March 2027</strong>.",
+            "When paying online, choose <strong>Tax Year 2026-27</strong>, not an assessment year.",
+        ],
+        "sections": [
+            ("dates", "Advance tax due dates for tax year 2026-27", table(
+                ["Due date", "Pay at least (cumulative)"],
+                [
+                    ["15 June 2026", "15% of the year's tax"],
+                    ["15 September 2026", "45%"],
+                    ["<strong>15 December 2026</strong>", "<strong>75%</strong>"],
+                    ["15 March 2027", "100%"],
+                ],
+                "Tax year 2026-27 = income earned from 1 April 2026 to 31 March 2027 (what used to be called FY 2026-27). Instalments are set by section 408 of the Income-tax Act, 2025.",
+            )),
+            ("who", "Who has to pay advance tax?", join(
+                p("Anyone whose tax for the year, after subtracting TDS and TCS, is <strong>₹10,000 or more</strong> (section 404). In practice that usually means:"),
+                ul([
+                    "<strong>Business owners, freelancers and professionals</strong> — no employer deducts tax for them.",
+                    "<strong>Salaried people with other income</strong> — rent, fixed-deposit interest, capital gains from shares or property, or foreign income, where TDS doesn't cover the full tax.",
+                    "<strong>NRIs</strong> with Indian rent or capital gains not fully covered by TDS.",
+                ]),
+                p("<strong>Who doesn't:</strong> a resident senior citizen (60 or older at any time during the year) with no business or professional income is exempt (section 403). People whose only income is salary usually don't need to pay, because the employer's TDS covers it."),
+            )),
+            ("how-much", "How to work out the December instalment", join(
+                steps([
+                    ("Estimate your income for the full year", "salary, business profit, rent, interest, capital gains — up to 31 March 2027"),
+                    ("Work out the tax on it", "under the regime you'll choose; our <a href=\"/tax-calculator\">free tax calculator</a> compares both"),
+                    ("Subtract TDS and TCS", "from Form 26AS / AIS, plus what your employer will still deduct this year"),
+                    ("Take 75% of the result", "then subtract what you paid on 15 June and 15 September"),
+                    ("Pay the balance by 15 December", "online, as below"),
+                ]),
+                callout("<strong>Example.</strong> A Hyderabad freelancer expects tax of ₹1,20,000 for the year, with ₹20,000 already deducted as TDS. Advance tax = ₹1,00,000. By 15 December she must have paid ₹75,000. She paid ₹45,000 by September, so she pays <strong>₹30,000</strong> now."),
+            )),
+            ("interest", "What if you pay late or too little?", join(
+                table(
+                    ["Interest", "When it applies", "Rate"],
+                    [
+                        ["Section 425 (formerly 234C)", "You paid less than 75% by 15 December", "1% a month for 3 months on the shortfall"],
+                        ["Section 424 (formerly 234B)", "Total advance tax paid by 31 March is under 90% of your final tax", "1% a month from 1 April until you pay"],
+                    ],
+                    "Shortfalls are rounded down to the nearest ₹100, and part of a month counts as a full month.",
+                ),
+                p("Using the example above: if the freelancer pays nothing in December, the ₹30,000 shortfall costs <strong>₹900</strong> (₹30,000 × 1% × 3). Paying a few days late still costs the full three months, so if you're short, pay as soon as you can — and certainly before 15 March."),
+                p("<strong>Exception:</strong> no section 425 interest arises on capital gains, lottery winnings, dividends, or income from a business or profession started during the year, provided you pay the tax on it in the instalments left after the income arose (or by 31 March if none are left)."),
+            )),
+            ("pay", "How to pay advance tax online", steps([
+                ("Open e-Pay Tax", "on the <a href=\"https://www.incometax.gov.in/iec/foportal/\" rel=\"noopener\" target=\"_blank\">income tax e-filing portal</a> — you can pay with or without logging in, using your PAN and mobile number"),
+                ("Choose Income Tax", "and select <strong>Tax Year 2026-27</strong> and type of payment <strong>Advance Tax</strong>"),
+                ("Enter the amount", "split into tax, surcharge and cess if you know it, or all under tax"),
+                ("Pay", "by net banking, debit card, UPI or NEFT/RTGS, or at an authorised bank's counter"),
+                ("Save the challan", "keep the receipt; the payment shows in your AIS / Form 26AS within a few days and is claimed in next year's return"),
+            ])),
+            ("presumptive", "Presumptive-scheme businesses and professionals", p(
+                "If you declare income under the presumptive scheme — now section 58 of the Income-tax Act, 2025, formerly 44AD (small businesses) and 44ADA (professionals) — you don't need to pay in December. You pay the whole year's advance tax in one go by <strong>15 March 2027</strong>. Miss that and interest is 1% for one month on the shortfall.",
+            )),
+        ],
+        "faqs": [
+            ("What is the advance tax due date in December 2026?",
+             "15 December 2026, a Tuesday. By then you must have paid 75% of your estimated tax for tax year 2026-27, including the June and September instalments."),
+            ("Do salaried employees have to pay advance tax?",
+             "Only if their tax after TDS is ₹10,000 or more — usually because of rent, interest or capital gains on top of salary. Alternatively, you can declare the other income to your employer so they deduct more TDS."),
+            ("What is the interest if I miss the 15 December instalment?",
+             "1% a month for three months on the shortfall under section 425 (formerly 234C) — effectively 3%. Paying late in December doesn't reduce it, but paying before 31 March avoids the larger section 424 interest."),
+            ("Do senior citizens have to pay advance tax?",
+             "Not if they are resident, aged 60 or more at any time in the year, and have no income from business or profession."),
+            ("Which year do I select when paying advance tax now?",
+             "Select Tax Year 2026-27 for income earned from April 2026 to March 2027. Under the Income-tax Act, 2025 the portal uses tax year, not assessment year, for this period."),
+            ("Did the Income-tax Act, 2025 change advance tax?",
+             "No. The Income Tax Department says there are no policy changes: the dates, the ₹10,000 threshold and the interest rates are the same. Only the section numbers changed (208 became 404, 211 became 408, 234B and 234C became 424 and 425)."),
+        ],
+        "sources": [
+            ("Income Tax Department — Tax payments FAQ (Income-tax Act, 2025)", "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payments"),
+            ("Income Tax Department e-filing portal — e-Pay Tax", INCOMETAX),
+            ("Taxmann — Advance tax under the Income-tax Act, 2025", "https://www.taxmann.com/post/blog/advance-tax-income-tax-act-2025"),
+        ],
+        "about": ["Advance tax", "Tax deadline", "Income-tax Act 2025", "Section 425"],
+        "service": "itr-filing-hyderabad",
+        "cta_title": "Not sure how much to pay by 15 December?",
+        "cta_text": "Send us your income details on WhatsApp and our CA will work out your instalment before the deadline.",
+        "wa_text": "Hi, I need help working out my advance tax for 15 December.",
+        "published": "2026-12-07", "modified": "2026-12-07", "modified_human": "7 December 2026",
+    },
     # ─────────────────────────────────────────── ITR due dates ──
     {
         "slug": "itr-due-dates-2026",
@@ -74,7 +170,7 @@ GUIDES = [
                         ["15 December 2026", "75%"],
                         ["15 March 2027", "100%"],
                     ],
-                    "Presumptive-scheme taxpayers (Sections 44AD / 44ADA) can pay the whole amount by 15 March. Shortfalls attract interest of 1% a month.",
+                    "Presumptive-scheme taxpayers (section 58 of the Income-tax Act, 2025, formerly 44AD / 44ADA) pay the whole amount by 15 March. Shortfalls attract interest of 1% a month. <a href=\"/guides/advance-tax-due-date-december-2026\">How to pay the 15 December instalment →</a>",
                 ),
             )),
             ("new-act", "Will the dates change under the Income-tax Act, 2025?", p(
@@ -103,7 +199,7 @@ GUIDES = [
         "cta_title": "Missed your ITR deadline?",
         "cta_text": "We can still file your FY 2025-26 return before 31 December 2026 — usually within 2–5 working days.",
         "wa_text": "Hi, I need to file my ITR before 31 December.",
-        "published": "2026-12-03", "modified": "2026-12-03", "modified_human": "3 December 2026",
+        "published": "2026-12-03", "modified": "2026-12-07", "modified_human": "7 December 2026",
     },
 
     # ─────────────────────────────────────────── Regime ──
