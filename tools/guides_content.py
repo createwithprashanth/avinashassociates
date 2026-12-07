@@ -14,6 +14,104 @@ BUDGET = "https://www.indiabudget.gov.in/"
 ITR_HELP = "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns"
 
 GUIDES = [
+    # ─────────────────────────────────────────── Company registration ──
+    {
+        "slug": "private-limited-company-registration-hyderabad",
+        "short": "Register a Pvt Ltd in Hyderabad",
+        "eyebrow": "Startups · Incorporation",
+        "h1": "How to Register a Private Limited Company in Hyderabad: Cost, Documents and Timeline",
+        "title": "Private Limited Company Registration in Hyderabad — Total Cost, Documents, Timeline (2026) | M Avinash &amp; Associates",
+        "meta": "Registering a Private Limited Company in Telangana: MCA fee nil up to ₹15 lakh capital, Telangana stamp duty about ₹1,520–₹2,020, 7–10 working days, documents and the first-180-days checklist.",
+        "answer": "A Private Limited Company in Hyderabad is usually registered in <strong>7–10 working days</strong> through the MCA's <strong>SPICe+</strong> form, which also issues the company's PAN and TAN. For a typical startup with up to ₹15 lakh authorised capital, the <strong>MCA filing fee is nil</strong>; the main government cost is <strong>Telangana stamp duty of about ₹1,520 to ₹2,020</strong>. You need two directors (one resident in India), PAN and Aadhaar for each, and proof of a registered office in Telangana. No minimum capital is required.",
+        "takeaways": [
+            "Time: <strong>7–10 working days</strong> once documents are ready.",
+            "MCA fee: <strong>nil</strong> up to ₹15 lakh authorised capital.",
+            "Telangana stamp duty: <strong>₹1,520</strong> at ₹1 lakh capital, <strong>₹2,020</strong> at ₹10 lakh.",
+            "Minimum 2 directors and 2 shareholders; at least one director resident in India.",
+            "A home address can be the registered office.",
+            "After incorporation: first board meeting and auditor within <strong>30 days</strong>, INC-20A within <strong>180 days</strong>.",
+        ],
+        "sections": [
+            ("cost", "What it costs in Telangana", join(
+                table(
+                    ["Item", "Amount", "Notes"],
+                    [
+                        ["MCA registration fee", "Nil", "For authorised capital up to ₹15 lakh"],
+                        ["Stamp duty on MOA", "₹500", "Telangana, flat"],
+                        ["Stamp duty on AOA", "0.15% of authorised capital", "Minimum ₹1,000"],
+                        ["Stamp duty on the SPICe+ form", "₹20", ""],
+                        ["Digital signatures and DIN", "Included in our fee", "One DSC per director; DIN is allotted in SPICe+"],
+                        ["PAN and TAN", "Issued with incorporation", "Through SPICe+, no separate application"],
+                        ["Our professional fee", "₹5,999 – ₹9,999", "Including DSC, DIN, drafting and filing"],
+                    ],
+                    "Stamp duty is paid online with the SPICe+ filing. Rates are as shown in the MCA stamp duty table for Telangana; we confirm the exact amount before filing.",
+                ),
+                callout("<strong>Example.</strong> Two founders in Madhapur start with ₹1 lakh authorised capital. Government cost: MCA fee nil + ₹500 (MOA) + ₹1,000 (AOA minimum) + ₹20 = <strong>₹1,520</strong>. With ₹10 lakh capital, the AOA duty is ₹1,500, so the total is <strong>₹2,020</strong>."),
+            )),
+            ("documents", "Documents you need", join(
+                p("<strong>For each director and shareholder:</strong>"),
+                ul([
+                    "PAN card and Aadhaar",
+                    "A recent photograph",
+                    "Address proof — bank statement or utility bill under 2 months old",
+                    "Email ID and mobile number",
+                    "Passport — for NRIs and foreign nationals",
+                ]),
+                p("<strong>For the registered office in Hyderabad:</strong> a recent electricity or water bill, plus the rent agreement or a no-objection letter from the owner. A residential flat is fine."),
+            )),
+            ("timeline", "Step by step: from idea to incorporation", steps([
+                ("Day 1 — structure and names", "decide directors, shareholding and authorised capital; shortlist two or three names and check them against existing companies and trademarks"),
+                ("Days 1–2 — digital signatures", "one DSC per director, issued online with video verification"),
+                ("Days 2–4 — name approval", "SPICe+ Part A to reserve the name with the Ministry of Corporate Affairs"),
+                ("Days 3–6 — incorporation filing", "SPICe+ Part B with e-MOA, e-AOA and AGILE-PRO-S, signed and submitted with the stamp duty"),
+                ("Days 7–10 — certificate", "Certificate of Incorporation with CIN, PAN and TAN"),
+            ])),
+            ("names", "Choosing a name that gets approved", ul([
+                "It must not be identical or too similar to an existing company, LLP or registered trademark.",
+                "It must end with \"Private Limited\".",
+                "Words like \"Bank\", \"Insurance\", \"National\" or \"India\" need extra approvals or justification.",
+                "A name that describes the business (\"Kavya Software Solutions Private Limited\") is approved more often than an invented one with no context.",
+                "Rejected names are the most common reason for delay, so give two or three options.",
+            ])),
+            ("after", "Your first 180 days after incorporation", table(
+                ["Deadline", "What to do"],
+                [
+                    ["Straight away", "Open the company's current account; register for GST if your turnover or business needs it"],
+                    ["Within 30 days", "Hold the first board meeting and appoint the first auditor"],
+                    ["Within 60 days", "Issue share certificates to the shareholders"],
+                    ["Within 180 days", "Shareholders pay for their shares, and the company files INC-20A (commencement of business)"],
+                    ["When you hire in Telangana", "Professional tax and Shops &amp; Establishments registration; PF and ESI once you cross 20 / 10 employees"],
+                    ["Every year", "Audit, AGM, and ROC returns (AOC-4 and MGT-7), plus the income tax return"],
+                ],
+                "A company can't start business or borrow until INC-20A is filed.",
+            )),
+        ],
+        "faqs": [
+            ("What is the total cost of registering a Private Limited Company in Hyderabad?",
+             "Government costs are about ₹1,520 to ₹2,020 for a company with up to ₹10 lakh authorised capital — Telangana stamp duty only, as the MCA fee is nil up to ₹15 lakh. Our professional fee is ₹5,999 – ₹9,999 including digital signatures and DIN."),
+            ("How long does company registration take in Hyderabad?",
+             "Usually 7–10 working days after the documents are ready. Name rejections and document corrections are the usual causes of delay."),
+            ("What is the minimum capital for a Private Limited Company?",
+             "There is no minimum. Many startups begin with ₹1 lakh authorised capital and ₹10,000 to ₹1 lakh paid-up capital."),
+            ("Can I register a company at my home address in Hyderabad?",
+             "Yes. A residential address can be the registered office with a recent utility bill and a no-objection letter from the owner."),
+            ("How many directors are needed?",
+             "At least two directors and two shareholders (they can be the same people). At least one director must have stayed in India for 182 days or more in the financial year."),
+            ("Should I choose a Private Limited Company or an LLP?",
+             "A Private Limited Company if you plan to raise investment or give ESOPs; an LLP for professional firms and family businesses that want lower compliance. See our Private Limited vs LLP guide."),
+        ],
+        "sources": [
+            ("Ministry of Corporate Affairs — MCA portal", MCA),
+            ("Company registration fees in Telangana (2026 breakdown)", "https://www.incorpx.io/blog/company-registration-fees-telangana-complete-cost"),
+            ("SPICe+ fee and stamp duty calculator", "https://www.corplawupdates.in/tools/fee-calculator/companies/spice-plus"),
+        ],
+        "about": ["Private limited company", "Company registration", "SPICe+", "Telangana stamp duty", "Hyderabad"],
+        "service": "company-registration-hyderabad",
+        "cta_title": "Ready to register your company?",
+        "cta_text": "We handle names, DSC, SPICe+ filing and the first-180-days compliance — visit our Punjagutta office or do it all online.",
+        "wa_text": "Hi, I want to register a Private Limited Company.",
+        "published": "2026-12-07", "modified": "2026-12-07", "modified_human": "7 December 2026",
+    },
     # ─────────────────────────────────────────── PF / ESI ──
     {
         "slug": "pf-esi-employer-checklist-social-security-code",
